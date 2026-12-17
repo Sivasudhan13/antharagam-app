@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface": "#181445", "primary-container": "#7c3aed", "secondary": "#674bb5", "outline": "#7b7487", "on-tertiary-fixed-variant": "#46464e", "error-container": "#ffdad6", "surface-container-high": "#e9e5ff", "tertiary-fixed": "#e4e1eb", "surface-dim": "#dad6ff", "primary": "#630ed4", "on-background": "#181445", "secondary-fixed": "#e8ddff", "surface-container-lowest": "#ffffff", "tertiary": "#4f4e56", "on-secondary-fixed": "#21005e", "surface-variant": "#e3dfff", "on-primary-fixed": "#25005a", "on-error-container": "#93000a", "on-tertiary-fixed": "#1b1b22", "inverse-primary": "#d2bbff", "outline-variant": "#ccc3d8", "surface-bright": "#fcf8ff", "tertiary-fixed-dim": "#c7c5cf", "on-secondary-container": "#3f1e8c", "on-tertiary-container": "#e8e5ef", "on-primary": "#ffffff", "inverse-on-surface": "#f3eeff", "background": "#fcf8ff", "on-secondary": "#ffffff", "surface": "#fcf8ff", "surface-container-low": "#f6f2ff", "on-secondary-fixed-variant": "#4f319c", "surface-tint": "#732ee4", "secondary-container": "#ab8ffe", "primary-fixed": "#eaddff", "on-primary-fixed-variant": "#5a00c6", "on-primary-container": "#ede0ff", "error": "#ba1a1a", "surface-container": "#efebff", "surface-container-highest": "#e3dfff", "on-surface-variant": "#4a4455", "on-error": "#ffffff", "tertiary-container": "#67666e", "inverse-surface": "#2d2a5b", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#cebdff", "primary-fixed-dim": "#d2bbff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin": "3rem", "space-xl": "2.5rem", "margin-mobile": "1.25rem", "gutter-mobile": "1rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem", "gutter": "1.5rem", "space-sm": "0.5rem" }, fontFamily: { "headline-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "display-mobile": ["Plus Jakarta Sans"], "display": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.015em", fontWeight: "600" }], "headline-lg-mobile": ["26px", { lineHeight: "34px", letterSpacing: "-0.015em", fontWeight: "600" }], "label-lg": ["15px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-md": ["22px", { lineHeight: "30px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }], "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }], "label-sm": ["11px", { lineHeight: "16px", letterSpacing: "0.03em", fontWeight: "600" }], "body-md": ["15px", { lineHeight: "24px", fontWeight: "400" }], "display-mobile": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }], "display": ["44px", { lineHeight: "52px", letterSpacing: "-0.02em", fontWeight: "700" }], "label-md": ["13px", { lineHeight: "18px", fontWeight: "500" }] } } } }</script><style>@layer base { html, body { width: 100%; margin: 0; padding: 0; background-color: #fcf8ff; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter-mobile flex items-center justify-between"><button aria-label="Go back" class="min-w-[44px] min-h-[44px] -ml-2 flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><div class="flex flex-col items-center justify-center"><span class="font-label-sm text-label-sm tracking-widest uppercase text-primary font-bold">ANTHARANGAM</span><h1 class="font-label-lg text-label-lg text-on-surface font-semibold">Checkout Payment</h1></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 bg-surface pb-safe"><div class="flex flex-col w-full px-margin-mobile space-y-space-lg pb-space-xl">
+<!-- Top Context Header & Security Pill -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">அந்தரங்கம் • Creator Studio</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Instant Payout Portal</span>
+</div>
+<div class="flex items-center space-x-1 bg-surface-container px-3 py-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-primary text-[15px]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">100% Encrypted</span>
+</div>
+</div>
+<!-- Hero Accrued Balance Card -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-container-low p-space-lg shadow-sm">
+<!-- Ambient Lavender Radial Glow Behind Balance -->
+<div class="absolute -top-10 -right-10 w-44 h-44 rounded-full bg-primary/10 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-8 -left-8 w-36 h-36 rounded-full bg-secondary/10 blur-xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Total Earnings Accrued</span>
+<span class="flex h-2 w-2 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+</div>
+<div class="flex items-center space-x-1 bg-surface-container-highest/80 px-2.5 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-primary text-[14px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Verified Host</span>
+</div>
+</div>
+<div class="flex items-baseline space-x-1.5">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold">₹14,850</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium">gross total</span>
+</div>
+<!-- Immediate Withdrawal Sub-bar -->
+<div class="flex items-center justify-between bg-surface-container-lowest p-3.5 rounded-xl shadow-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ready to Withdraw Now</span>
+<span class="font-headline-md text-headline-md text-primary font-bold leading-tight">₹8,200</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Creator Notice & Limit Rules Bar -->
+<div class="flex flex-col space-y-space-sm bg-surface-container-high/60 p-space-md rounded-2xl">
+<div class="flex items-start space-x-2.5">
+<div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-on-primary text-[16px]">info</span>
+</div>
+<div class="flex flex-col flex-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Minimum withdrawal threshold is ₹100</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Instant direct dispatch to your UPI with zero platform processing fees.</span>
+</div>
+</div>
+<!-- Quick Rule Micro-Pills -->
+<div class="grid grid-cols-3 gap-1.5 pt-1">
+<div class="flex flex-col items-center justify-center bg-surface-container-lowest py-2 px-1 rounded-xl text-center shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Min Limit</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">₹100</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-surface-container-lowest py-2 px-1 rounded-xl text-center shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Daily Cap</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">₹50,000</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-surface-container-lowest py-2 px-1 rounded-xl text-center shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Settlement</span>
+<span class="font-label-md text-label-md text-primary font-bold">⚡ &lt;15 Mins</span>
+</div>
+</div>
+</div>
+<!-- Interactive Withdrawal Amount Input Section -->
+<div class="flex flex-col space-y-space-md">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold" for="payoutAmountInput">Enter Amount</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Max available: ₹8,200</span>
+</div>
+<!-- Input Box -->
+<div class="relative flex items-center bg-surface-container-lowest rounded-2xl shadow-sm px-4 py-3.5 focus-within:shadow-md transition-shadow">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-bold mr-2 select-none">₹</span>
+<input class="w-full bg-transparent font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold outline-none placeholder:text-outline-variant" id="payoutAmountInput" max="8200" min="100" placeholder="0" type="number" value="5000"/>
+<button class="shrink-0 bg-primary-fixed text-on-primary-fixed px-3 py-1.5 rounded-full font-label-sm text-label-sm font-bold active:scale-95 transition-transform" id="btnMaxAmount" type="button">
+        Max All
+      </button>
+</div>
+<!-- Helper Validation Feedback -->
+<div class="flex items-center space-x-1.5 px-1" id="validationFeedback">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Amount meets minimum threshold (₹100)</span>
+</div>
+<!-- Preset Increment Chips -->
+<div class="flex flex-wrap gap-2 pt-1">
+<button class="preset-chip bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold px-3.5 py-2 rounded-xl transition-colors" data-preset="500" type="button">
+        +₹500
+      </button>
+<button class="preset-chip bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold px-3.5 py-2 rounded-xl transition-colors" data-preset="1000" type="button">
+        +₹1,000
+      </button>
+<button class="preset-chip bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold px-3.5 py-2 rounded-xl transition-colors" data-preset="2000" type="button">
+        +₹2,000
+      </button>
+<button class="preset-chip bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold px-3.5 py-2 rounded-xl transition-colors" data-preset="5000" type="button">
+        +₹5,000
+      </button>
+<button class="preset-chip bg-primary-fixed/60 hover:bg-primary-fixed text-on-primary-fixed font-label-md text-label-md font-semibold px-3.5 py-2 rounded-xl transition-colors" data-preset="8200" type="button">
+        Full Balance
+      </button>
+</div>
+</div>
+<!-- Payout Destination Account Card -->
+<div class="flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Payout Destination</span>
+<button class="font-label-sm text-label-sm text-primary font-bold" type="button">Change</button>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest p-4 rounded-2xl shadow-sm">
+<div class="flex items-center space-x-3.5 min-w-0">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[26px]">account_balance</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center space-x-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">Google Pay / PhonePe UPI</span>
+<span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">priya.host@okaxis</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Primary linked account</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[22px]">chevron_right</span>
+</div>
+</div>
+<!-- Trust Badges & Guarantee -->
+<div class="flex flex-col items-center justify-center space-y-1.5 py-2 text-center">
+<div class="flex items-center space-x-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">lock</span>
+<span>256-Bit Bank Grade SSL Encryption</span>
+<span>•</span>
+<span>NPCI Approved</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Creator identity &amp; account details are strictly anonymized</span>
+</div>
+<!-- Sticky Bottom Trigger Button -->
+<div class="pt-2">
+<button class="w-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold py-4 rounded-2xl shadow-md active:scale-[0.99] transition-all flex items-center justify-center space-x-2" id="submitWithdrawBtn" type="button">
+<span id="btnSubmitLabel">Withdraw ₹5,000 Now</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<script>
+  (function initWithdrawalMicroInteractions() {
+    const input = document.getElementById('payoutAmountInput');
+    const submitBtn = document.getElementById('submitWithdrawBtn');
+    const btnSubmitLabel = document.getElementById('btnSubmitLabel');
+    const maxBtn = document.getElementById('btnMaxAmount');
+    const feedback = document.getElementById('validationFeedback');
+    const presetChips = document.querySelectorAll('.preset-chip');
+    const maxBalance = 8200;
+    const minThreshold = 100;
+
+    function updateState(val) {
+      const num = parseInt(val, 10);
+      if (isNaN(num) || num <= 0) {
+        feedback.innerHTML = '<span class="material-symbols-outlined text-error text-[18px]">error</span><span class="font-label-sm text-label-sm text-error font-semibold">Please enter an amount</span>';
+        btnSubmitLabel.textContent = 'Enter Valid Amount';
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-50');
+      } else if (num < minThreshold) {
+        feedback.innerHTML = '<span class="material-symbols-outlined text-error text-[18px]">error</span><span class="font-label-sm text-label-sm text-error font-semibold">Minimum withdrawal amount is ₹100</span>';
+        btnSubmitLabel.textContent = 'Minimum ₹100 Required';
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-50');
+      } else if (num > maxBalance) {
+        feedback.innerHTML = '<span class="material-symbols-outlined text-error text-[18px]">warning</span><span class="font-label-sm text-label-sm text-error font-semibold">Amount exceeds available ₹8,200</span>';
+        btnSubmitLabel.textContent = 'Exceeds Available Balance';
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-50');
+      } else {
+        feedback.innerHTML = '<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span><span class="font-label-sm text-label-sm text-primary font-semibold">Amount is ready for instant transfer</span>';
+        btnSubmitLabel.textContent = 'Withdraw ₹' + num.toLocaleString('en-IN') + ' Now';
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-50');
+      }
+    }
+
+    if (input) {
+      input.addEventListener('input', function(e) {
+        updateState(e.target.value);
+      });
+    }
+
+    if (maxBtn) {
+      maxBtn.addEventListener('click', function() {
+        input.value = maxBalance;
+        updateState(maxBalance);
+      });
+    }
+
+    presetChips.forEach(function(chip) {
+      chip.addEventListener('click', function() {
+        var addVal = parseInt(chip.getAttribute('data-preset'), 10);
+        if (addVal === maxBalance) {
+          input.value = maxBalance;
+        } else {
+          var current = parseInt(input.value, 10) || 0;
+          var next = Math.min(current + addVal, maxBalance);
+          input.value = next;
+        }
+        updateState(input.value);
+      });
+    });
+
+    if (submitBtn) {
+      submitBtn.addEventListener('click', function() {
+        var finalAmt = input.value;
+        btnSubmitLabel.textContent = 'Processing ₹' + finalAmt + '...';
+        submitBtn.disabled = true;
+        setTimeout(function() {
+          btnSubmitLabel.textContent = 'Transfer Dispatched ⚡';
+        }, 1200);
+      });
+    }
+  })();
+</script></main></body></html>

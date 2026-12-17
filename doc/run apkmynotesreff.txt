@@ -1,0 +1,55 @@
+No — the APK is only the mobile app (frontend). The backend runs separately on your laptop.
+
+How it works
+
+Phone (APK)  ──WiFi──>  Laptop (Backend on port 5000)  ──>  MongoDB
+Component	Where it runs	What it does
+APK	Phone/emulator	UI, screens, Google login, Agora calls
+Backend	Your laptop	API, auth, database, socket signalling
+MongoDB	Your laptop	Stores users, calls, payments
+Metro	Your laptop	Serves JS bundle to the app (dev only)
+To use the app on any phone:
+1. Start the backend on your laptop:
+
+bash
+
+cd e:/invoices/draft/a-mobile/backend && npm run dev
+2. Check your laptop's WiFi IP:
+
+bash
+
+ipconfig | grep IPv4
+3. Update the IP in the app: If the IP changed, update 
+client.ts
+:
+
+
+const BACKEND_IP = '10.206.48.73';  // ← your laptop's current WiFi IP
+4. Install the APK on any phone:
+
+
+adb install antharangam-release.apk
+Or copy the APK file to the phone and tap to install.
+
+5. Both phone and laptop must be on the same WiFi network.
+
+For production (no laptop needed)
+If you want the app to work without your laptop running, you'd need to:
+
+Deploy the backend to a cloud server (AWS, DigitalOcean, etc.)
+Point BACKEND_IP in client.ts to that server's URL
+Rebuild the APK
+Want me to set up the backend for cloud deployment?
+
+Est. Credits Used: 0.43
+Elapsed time: 48s
+
+
+
+
+
+
+
+
+Auto
+

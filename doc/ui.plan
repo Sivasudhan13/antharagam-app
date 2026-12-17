@@ -1,0 +1,395 @@
+# TASK: BUILD COMPLETE ANTHARANGAM MOBILE APP UI INSIDE EXISTING FOLDER
+
+## Project Folder
+
+stitch_antharangam_anonymous_calling_app
+
+## Main Instruction
+
+First, inspect the existing project folder:
+
+`stitch_antharangam_anonymous_calling_app`
+
+IMPORTANT:
+- Create all UI designs and frontend code inside this exact folder.
+- Do not create another project folder.
+- Do not create a duplicate project.
+- Do not delete existing files without checking them.
+- If the folder already contains a project, understand its architecture and continue using it.
+- Preserve existing useful configurations and dependencies.
+- Create missing files and directories where necessary.
+
+## Project Name
+
+ANTHARANGAM (அந்தரங்கம்)
+
+Tagline: Real People. Anytime. Always Stay Anonymous.
+
+## OBJECTIVE
+
+Build the complete mobile application UI/UX for ANTHARANGAM.
+
+Create two separate user experiences:
+
+1. Male User Application.
+2. Female User Application.
+
+Also create a separate Admin Dashboard UI if the existing project architecture supports it.
+
+This task is primarily focused on completing ALL frontend screens, navigation, reusable components, interactions, and responsive UI.
+
+Do not stop after creating the home screen.
+
+## 1. DESIGN SYSTEM
+color , font : in this folder 
+
+Design requirements:
+- Premium gradient backgrounds.
+- Modern rounded cards.
+- Beautiful profile cards.
+- Premium wallet cards.
+- Attractive earnings dashboard.
+- Smooth animations.
+- Modern typography.
+- Minimal icons.
+- Consistent spacing.
+- Professional mobile navigation.
+- Beautiful empty states and loading states.
+
+The application must look like a real commercial social calling application.
+
+Avoid generic templates and outdated social media layouts.
+
+## 2. SCREENS TO CREATE
+
+### A. Splash and Onboarding
+
+Create:
+- Splash Screen.
+- Welcome Screen.
+- Privacy Introduction.
+- Anonymous Communication Introduction.
+- Login Screen.
+- Role Selection.
+- Male Registration.
+- Female Registration.
+
+Include:
+- Skip.
+- Next.
+- Continue.
+- Get Started.
+
+### B. Male User Screens
+
+Create all these screens:
+
+1. Male Home Dashboard.
+2. Popular Profiles.
+3. New Profiles.
+4. Female Profile Details.
+5. Audio Call Confirmation.
+6. Video Call Confirmation.
+7. Random Call Matching.
+8. Incoming Call.
+9. Outgoing Call.
+10. Active Audio Call.
+11. Active Video Call.
+12. Call Ended Summary.
+13. Coin Wallet.
+14. Coin Package Selection.
+15. Payment Checkout.
+16. Payment Processing.
+17. Payment Success.
+18. Payment Failed.
+19. Payment Pending.
+20. Purchase History.
+21. Call History.
+22. Favourite Profiles.
+23. Blocked Profiles.
+24. Male Profile.
+25. Edit Profile.
+26. Notifications.
+27. Help and Support.
+28. Privacy Policy.
+29. Terms and Conditions.
+30. Delete Account Confirmation.
+31. Logout Confirmation.
+
+Male Bottom Navigation:
+
+Home | Calls | Profile
+
+### C. Female User Screens
+
+Create all these screens:
+
+1. Female Registration Step 1.
+2. Female Registration Step 2.
+3. Voice Consent and Recording.
+4. Verification Pending.
+5. Verification Approved.
+6. Verification Rejected.
+7. Incoming Notification Permission.
+8. Female Home Dashboard.
+9. Earnings Overview.
+10. Earnings History.
+11. Audio Earnings.
+12. Video Earnings.
+13. Call Availability.
+14. Incoming Audio Call.
+15. Incoming Video Call.
+16. Outgoing Call Status.
+17. Active Audio Call.
+18. Active Video Call.
+19. Call Ended Summary.
+20. Bank Details.
+21. Add Bank Account.
+22. Edit Bank Details.
+23. Withdraw Earnings.
+24. Withdrawal Confirmation.
+25. Withdrawal Processing.
+26. Withdrawal Success.
+27. Withdrawal History.
+28. Female Call History.
+29. Favourite Users.
+30. Blocked Users.
+31. Female Profile.
+32. Edit Profile.
+33. Notifications.
+34. Help and Support.
+35. Privacy Policy.
+36. Terms and Conditions.
+37. Delete Account Confirmation.
+38. Logout Confirmation.
+
+Female Bottom Navigation:
+
+Home | Calls | Profile
+
+Female Home Dashboard must include:
+- Total Earnings.
+- Available Balance.
+- Total Calls.
+- Total Call Duration.
+- Audio Earnings.
+- Video Earnings.
+- Earnings History.
+- Call Availability.
+
+Earning rates:
+- Audio: ₹3 per minute.
+- Video: ₹8 per minute.
+
+### D. Admin Dashboard UI
+
+Create a separate admin web dashboard with:
+
+- Admin Login.
+- Dashboard Analytics.
+- Male Users.
+- Female Users.
+- Verification Requests.
+- User Details.
+- Call Transactions.
+- Coin Transactions.
+- Earnings Management.
+- Withdrawal Requests.
+- Bank Verification.
+- User Reports.
+- Support Tickets.
+- Platform Settings.
+
+Use a professional dark admin dashboard design.
+
+## 3. FUNCTIONAL UI REQUIREMENTS
+
+Every screen must have working navigation.
+
+Implement:
+- Button interactions.
+- Tab switching.
+- Bottom navigation.
+- Back navigation.
+- Modal dialogs.
+- Confirmation popups.
+- Form validation.
+- Password visibility.
+- Profile image upload preview.
+- Avatar selection.
+- Search functionality.
+- Language selection.
+- Toggle switches.
+- Coin package selection.
+- Withdrawal amount validation.
+- Call screen timer preview.
+- Loading animations.
+- Success and failure screens.
+
+Use local sample data for UI previews.
+
+For the prototype:
+- Use mock authentication where backend is unavailable.
+- Use mock payment status.
+- Clearly separate simulated actions from real integrations.
+- Do not claim real payments or calls are working unless actually integrated.
+
+## 4. NAVIGATION WORKFLOW
+
+Male:
+
+Splash → Onboarding → Login → Role Selection → Male Registration → Male Dashboard.
+
+Male Dashboard → Select Profile → Profile Details → Audio/Video Call → Call Summary.
+
+Male Dashboard → Wallet → Select Coins → Checkout → Payment Status → Wallet Updated.
+
+Female:
+
+Splash → Onboarding → Login → Role Selection → Female Registration → Voice Consent → Verification → Female Dashboard.
+
+Female Dashboard → Incoming Call → Accept → Active Call → Call Summary → Earnings Updated.
+
+Female Dashboard → Earnings → Bank Details → Withdraw → Confirmation → Withdrawal Status.
+
+## 5. FOLDER STRUCTURE
+
+Organize the existing project into a clean structure similar to:
+
+src/
+  assets/
+    images/
+    icons/
+    animations/
+
+  components/
+    common/
+    buttons/
+    cards/
+    navigation/
+    modals/
+    forms/
+
+  layouts/
+    AuthLayout/
+    MaleLayout/
+    FemaleLayout/
+    AdminLayout/
+
+  navigation/
+    AuthNavigator/
+    MaleNavigator/
+    FemaleNavigator/
+    AdminNavigator/
+
+  screens/
+    onboarding/
+    authentication/
+    male/
+      home/
+      profiles/
+      calls/
+      wallet/
+      payments/
+      history/
+      profile/
+    female/
+      registration/
+      verification/
+      home/
+      earnings/
+      calls/
+      bank/
+      withdrawal/
+      history/
+      profile/
+    admin/
+
+  services/
+  hooks/
+  context/
+  constants/
+  theme/
+  utils/
+
+  App.js
+
+Adapt the structure to the existing framework. Do not blindly replace existing configuration files.
+
+## 6. TECHNICAL REQUIREMENTS
+
+Inspect the current dependencies and framework before coding.
+
+If the project is React Native:
+- Use React Native.
+- Use React Navigation.
+- Use reusable components.
+- Use appropriate icon libraries.
+- Use React Native StyleSheet or the existing styling solution.
+- Ensure Android and iOS compatibility.
+
+If the project uses Expo, preserve the existing Expo configuration.
+
+If the project uses another framework, continue using that framework instead of unnecessarily migrating it.
+
+## 7. UI QUALITY REQUIREMENTS
+
+Every screen must have:
+- Proper spacing.
+- Consistent colors.
+- Consistent typography.
+- Correct alignment.
+- Reusable components.
+- Scrollable content where required.
+- Responsive layouts.
+- Keyboard-aware forms.
+- Proper safe-area handling.
+
+Create realistic sample profile data, transaction data, earnings data, and call history.
+
+Never use automatic device profile photos.
+
+Use attractive predefined avatars and local placeholder images.
+
+## 8. FINAL VALIDATION
+
+After implementation:
+
+1. Check all files.
+2. Check all imports.
+3. Check navigation routes.
+4. Check reusable components.
+5. Check missing screens.
+6. Check Android rendering.
+7. Check iOS compatibility.
+8. Fix TypeScript or JavaScript errors.
+9. Fix styling errors.
+10. Run the application.
+11. Test every button and navigation flow.
+12. Ensure no blank screens exist.
+
+## FINAL INSTRUCTION
+
+Work directly inside:
+
+`stitch_antharangam_anonymous_calling_app`
+
+Create the COMPLETE ANTHARANGAM application UI.
+
+Do not just provide code snippets or instructions.
+
+Actually create and modify the project files.
+
+Do not stop after creating a few screens.
+
+Finish all male screens, female screens, onboarding screens, shared components, navigation, and admin dashboard UI.
+
+At the end, provide:
+- Files created.
+- Files modified.
+- Completed screens.
+- Navigation workflow.
+- Remaining backend integrations.
+- Commands to run the application.
+
+Start by inspecting the existing folder and then implement the entire UI systematically.

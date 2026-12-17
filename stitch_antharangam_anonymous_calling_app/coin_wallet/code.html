@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "background": "#fcf8ff", "primary-fixed": "#eaddff", "error": "#ba1a1a", "surface": "#fcf8ff", "error-container": "#ffdad6", "surface-container-lowest": "#ffffff", "primary-fixed-dim": "#d2bbff", "tertiary-container": "#67666e", "on-surface-variant": "#4a4455", "on-secondary-fixed-variant": "#4f319c", "secondary-fixed": "#e8ddff", "surface-container": "#efebff", "on-tertiary-container": "#e8e5ef", "surface-variant": "#e3dfff", "surface-dim": "#dad6ff", "inverse-primary": "#d2bbff", "outline-variant": "#ccc3d8", "surface-container-highest": "#e3dfff", "tertiary": "#4f4e56", "on-surface": "#181445", "on-primary-fixed": "#25005a", "secondary-container": "#ab8ffe", "inverse-on-surface": "#f3eeff", "on-tertiary-fixed": "#1b1b22", "on-background": "#181445", "tertiary-fixed-dim": "#c7c5cf", "on-secondary-container": "#3f1e8c", "on-primary-fixed-variant": "#5a00c6", "on-primary-container": "#ede0ff", "on-error": "#ffffff", "outline": "#7b7487", "tertiary-fixed": "#e4e1eb", "on-error-container": "#93000a", "secondary": "#674bb5", "on-tertiary-fixed-variant": "#46464e", "on-tertiary": "#ffffff", "primary": "#630ed4", "on-secondary-fixed": "#21005e", "surface-bright": "#fcf8ff", "secondary-fixed-dim": "#cebdff", "surface-container-low": "#f6f2ff", "on-secondary": "#ffffff", "surface-tint": "#732ee4", "inverse-surface": "#2d2a5b", "surface-container-high": "#e9e5ff", "primary-container": "#7c3aed", "on-primary": "#ffffff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-lg": "1.5rem", "space-md": "1rem", "space-xs": "0.25rem", "gutter-mobile": "1rem", "margin": "3rem", "margin-mobile": "1.25rem", "space-sm": "0.5rem", "gutter": "1.5rem", "space-xl": "2.5rem" }, fontFamily: { "headline-lg-mobile": ["Plus Jakarta Sans"], "display-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "display": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"] }, fontSize: { "headline-lg-mobile": ["26px", { lineHeight: "34px", letterSpacing: "-0.015em", fontWeight: "600" }], "display-mobile": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }], "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.015em", fontWeight: "600" }], "label-md": ["13px", { lineHeight: "18px", fontWeight: "500" }], "display": ["44px", { lineHeight: "52px", letterSpacing: "-0.02em", fontWeight: "700" }], "body-md": ["15px", { lineHeight: "24px", fontWeight: "400" }], "label-sm": ["11px", { lineHeight: "16px", letterSpacing: "0.03em", fontWeight: "600" }], "headline-md": ["22px", { lineHeight: "30px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }], "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }], "label-lg": ["15px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen antialiased pt-safe pb-safe"><main class="flex flex-col relative w-full px-gutter-mobile bg-surface min-h-screen"><div class="flex flex-col w-full pb-8">
+<!-- Top Navigation & Brand Header -->
+<div class="flex items-center justify-between py-2 mb-3">
+<div class="flex items-center gap-3">
+<button aria-label="Go back" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface shadow-sm active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<div>
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-md text-headline-md font-bold tracking-tight text-primary">ANTHARANGAM</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">அந்தரங்கம்</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+          Coin Treasury
+        </p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-high px-2.5 py-1.5 rounded-full shadow-sm">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface-variant">Instant Credit</span>
+</div>
+</div>
+<!-- Trust Banner Micro-strip -->
+<div class="flex items-center justify-center gap-2 py-1.5 px-3 mb-4 rounded-full bg-primary-fixed text-on-primary-fixed shadow-sm">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">100% Encrypted &amp; Anonymous Billing</span>
+</div>
+<!-- Hero Coin Balance Card -->
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-br from-primary-container via-primary to-[#490aa3] text-on-primary p-5 shadow-lg mb-6">
+<div class="absolute -right-6 -bottom-6 w-36 h-36 rounded-full bg-white/10 blur-xl pointer-events-none"></div>
+<div class="absolute right-3 top-3 opacity-20 pointer-events-none">
+<span class="material-symbols-outlined text-[100px] leading-none text-white">toll</span>
+</div>
+<div class="relative z-10 flex flex-col">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-on-primary-container font-semibold">Available Coins Balance</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/20 text-white font-label-sm text-label-sm backdrop-blur-sm">
+<span class="material-symbols-outlined text-[13px] text-amber-300" style="font-variation-settings: 'FILL' 1;">bolt</span>
+          Instant Top-Up Active
+        </span>
+</div>
+<div class="flex items-baseline gap-2 mb-3">
+<div class="w-9 h-9 rounded-full bg-amber-400 flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-amber-950 text-[24px]" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+</div>
+<span class="font-display-mobile text-display-mobile font-bold tracking-tight text-white" id="currentBalance">2,450</span>
+<span class="font-label-lg text-label-lg font-medium text-on-primary-container">Coins</span>
+</div>
+<!-- Equivalency Pill -->
+<div class="flex flex-wrap items-center gap-2 pt-2 bg-white/10 rounded-lg p-2.5 backdrop-blur-sm">
+<div class="flex items-center gap-1 text-white">
+<span class="material-symbols-outlined text-[15px] text-amber-300">graphic_eq</span>
+<span class="font-label-sm text-label-sm font-medium">≈ 81 mins Audio</span>
+</div>
+<span class="text-white/40 font-label-sm text-label-sm">•</span>
+<div class="flex items-center gap-1 text-white">
+<span class="material-symbols-outlined text-[15px] text-violet-200">videocam</span>
+<span class="font-label-sm text-label-sm font-medium">≈ 30 mins Private Video</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Package Selection Section -->
+<div class="flex flex-col mb-6">
+<div class="flex items-center justify-between mb-1">
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">Select Coin Package</h2>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Up to 35% OFF</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Bonus coins credited instantly to your account</p>
+<!-- Packages 2-Column Grid -->
+<div class="grid grid-cols-2 gap-3" id="packagesGrid">
+<!-- Tier 1: Starter -->
+<div class="package-card relative flex flex-col justify-between p-3.5 rounded-xl bg-surface-container-low shadow-sm cursor-pointer transition-all active:scale-[0.98]" data-coins="40" data-price="49">
+<div class="flex items-start justify-between mb-2">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-amber-500 shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+</div>
+<div class="selection-indicator w-5 h-5 rounded-full bg-surface-container flex items-center justify-center">
+<span class="indicator-dot w-2 h-2 rounded-full bg-transparent"></span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">40</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Coins</span>
+</div>
+<span class="inline-block mt-0.5 px-1.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Starter Pack</span>
+</div>
+<button class="mt-3 w-full py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md font-bold shadow-sm" type="button">
+          ₹49
+        </button>
+</div>
+<!-- Tier 2: Popular -->
+<div class="package-card relative flex flex-col justify-between p-3.5 rounded-xl bg-surface-container-low shadow-sm cursor-pointer transition-all active:scale-[0.98]" data-coins="120" data-price="129">
+<div class="absolute -top-2.5 right-3 bg-secondary text-on-secondary px-2 py-0.5 rounded-full font-label-sm text-label-sm font-bold shadow-sm">
+          POPULAR
+        </div>
+<div class="flex items-start justify-between mb-2">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-amber-500 shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">paid</span>
+</div>
+<div class="selection-indicator w-5 h-5 rounded-full bg-surface-container flex items-center justify-center">
+<span class="indicator-dot w-2 h-2 rounded-full bg-transparent"></span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">120</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Coins</span>
+</div>
+<span class="inline-block mt-0.5 px-1.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">+10 Bonus</span>
+</div>
+<button class="mt-3 w-full py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md font-bold shadow-sm" type="button">
+          ₹129
+        </button>
+</div>
+<!-- Tier 3: Value -->
+<div class="package-card relative flex flex-col justify-between p-3.5 rounded-xl bg-surface-container-low shadow-sm cursor-pointer transition-all active:scale-[0.98]" data-coins="250" data-price="249">
+<div class="flex items-start justify-between mb-2">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-amber-500 shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">paid</span>
+</div>
+<div class="selection-indicator w-5 h-5 rounded-full bg-surface-container flex items-center justify-center">
+<span class="indicator-dot w-2 h-2 rounded-full bg-transparent"></span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">250</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Coins</span>
+</div>
+<span class="inline-block mt-0.5 px-1.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">+30 Bonus</span>
+</div>
+<button class="mt-3 w-full py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md font-bold shadow-sm" type="button">
+          ₹249
+        </button>
+</div>
+<!-- Tier 4: Tier 500 -->
+<div class="package-card relative flex flex-col justify-between p-3.5 rounded-xl bg-surface-container-low shadow-sm cursor-pointer transition-all active:scale-[0.98]" data-coins="500" data-price="449">
+<div class="flex items-start justify-between mb-2">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-amber-500 shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">savings</span>
+</div>
+<div class="selection-indicator w-5 h-5 rounded-full bg-surface-container flex items-center justify-center">
+<span class="indicator-dot w-2 h-2 rounded-full bg-transparent"></span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">500</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Coins</span>
+</div>
+<span class="inline-block mt-0.5 px-1.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">+75 Bonus • 15% OFF</span>
+</div>
+<button class="mt-3 w-full py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md font-bold shadow-sm" type="button">
+          ₹449
+        </button>
+</div>
+<!-- Tier 5: Recommended (Selected by Default) -->
+<div class="package-card is-selected relative flex flex-col justify-between p-3.5 rounded-xl bg-surface-container shadow-md cursor-pointer transition-all active:scale-[0.98]" data-coins="1000" data-price="799">
+<div class="absolute -top-2.5 right-2 bg-primary text-on-primary px-2.5 py-0.5 rounded-full font-label-sm text-label-sm font-bold shadow-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          RECOMMENDED
+        </div>
+<div class="flex items-start justify-between mb-2">
+<div class="w-8 h-8 rounded-full bg-primary-container text-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<div class="selection-indicator w-5 h-5 rounded-full bg-primary flex items-center justify-center shadow-sm">
+<span class="indicator-dot w-2 h-2 rounded-full bg-white"></span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">1,000</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Coins</span>
+</div>
+<span class="inline-block mt-0.5 px-1.5 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold">+200 Bonus • 25% OFF</span>
+</div>
+<button class="mt-3 w-full py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm" type="button">
+          ₹799
+        </button>
+</div>
+<!-- Tier 6: VIP 2000 -->
+<div class="package-card relative flex flex-col justify-between p-3.5 rounded-xl bg-surface-container-low shadow-sm cursor-pointer transition-all active:scale-[0.98]" data-coins="2000" data-price="1499">
+<div class="flex items-start justify-between mb-2">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-amber-500 shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">diamond</span>
+</div>
+<div class="selection-indicator w-5 h-5 rounded-full bg-surface-container flex items-center justify-center">
+<span class="indicator-dot w-2 h-2 rounded-full bg-transparent"></span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">2,000</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Coins</span>
+</div>
+<span class="inline-block mt-0.5 px-1.5 py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold">+500 • VIP Pass</span>
+</div>
+<button class="mt-3 w-full py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md font-bold shadow-sm" type="button">
+          ₹1,499
+        </button>
+</div>
+</div>
+</div>
+<!-- Fast Checkout Card -->
+<div class="p-4 rounded-xl bg-surface-container shadow-sm mb-6 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[22px] text-primary">account_balance_wallet</span>
+<div>
+<p class="font-label-lg text-label-lg font-bold text-on-surface">Express Checkout</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Supports Google Pay, PhonePe, UPI &amp; Cards</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-lowest px-2 py-1 rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm font-bold text-secondary">UPI / GPay</span>
+</div>
+</div>
+<!-- Payment Badges List -->
+<div class="flex items-center justify-between pt-2">
+<div class="flex items-center gap-2">
+<span class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm font-semibold shadow-sm">PhonePe</span>
+<span class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm font-semibold shadow-sm">GPay</span>
+<span class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm font-semibold shadow-sm">Paytm</span>
+<span class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm font-semibold shadow-sm">Cards</span>
+</div>
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+</div>
+<!-- Active CTA Trigger -->
+<button class="w-full py-3.5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg font-bold shadow-md flex items-center justify-center gap-2 active:scale-98 transition-transform" id="payButton" type="button">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+<span>Top-Up 1,000 Coins • ₹799</span>
+</button>
+</div>
+<!-- Purchase History Section -->
+<div class="flex flex-col mb-4">
+<div class="flex items-center justify-between mb-3">
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">Recent Purchase History</h3>
+<button class="font-label-md text-label-md font-bold text-primary active:opacity-75" type="button">View All</button>
+</div>
+<div class="flex flex-col gap-2.5">
+<!-- Transaction 1 -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">+500 Coins Pack</span>
+<span class="px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-sm text-label-sm font-bold">Success</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Yesterday, 09:42 PM • Ref #UPI-94821</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">₹449</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">UPI Auto</p>
+</div>
+</div>
+<!-- Transaction 2 -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">+120 Coins Pack</span>
+<span class="px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-sm text-label-sm font-bold">Success</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">24 Oct, 04:15 PM • Google Pay</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">₹129</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">GPay UPI</p>
+</div>
+</div>
+<!-- Transaction 3 -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">+250 Coins Pack</span>
+<span class="px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-sm text-label-sm font-bold">Success</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">18 Oct, 11:30 AM • PhonePe</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">₹249</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">PhonePe</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Trust & Security Badges -->
+<div class="mt-4 p-4 rounded-xl bg-surface-container-low flex flex-col gap-3 shadow-sm">
+<div class="flex items-center justify-center gap-4 text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">security</span>
+<span class="font-label-sm text-label-sm font-semibold">256-Bit SSL</span>
+</div>
+<span class="text-outline-variant font-label-sm text-label-sm">•</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">flash_on</span>
+<span class="font-label-sm text-label-sm font-semibold">Instant UPI Delivery</span>
+</div>
+<span class="text-outline-variant font-label-sm text-label-sm">•</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">visibility_off</span>
+<span class="font-label-sm text-label-sm font-semibold">Discreet</span>
+</div>
+</div>
+<p class="font-label-sm text-label-sm text-center text-on-surface-variant opacity-80">
+      Antharangam handles transactions discreetly. Bank statements display generic descriptor for complete personal privacy.
+    </p>
+</div>
+</div>
+<script>
+  (function() {
+    const cards = document.querySelectorAll('.package-card');
+    const payBtn = document.getElementById('payButton');
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        // Reset all cards
+        cards.forEach(c => {
+          c.classList.remove('is-selected', 'bg-surface-container', 'shadow-md');
+          c.classList.add('bg-surface-container-low', 'shadow-sm');
+          
+          const ind = c.querySelector('.selection-indicator');
+          const dot = c.querySelector('.indicator-dot');
+          if (ind && dot) {
+            ind.classList.remove('bg-primary');
+            ind.classList.add('bg-surface-container');
+            dot.classList.remove('bg-white');
+            dot.classList.add('bg-transparent');
+          }
+          const btn = c.querySelector('button');
+          if (btn && !c.dataset.isRecommended) {
+            btn.classList.remove('bg-primary', 'text-on-primary');
+            btn.classList.add('bg-surface-container-high', 'text-on-surface');
+          }
+        });
+
+        // Activate clicked card
+        card.classList.add('is-selected', 'bg-surface-container', 'shadow-md');
+        card.classList.remove('bg-surface-container-low');
+
+        const activeInd = card.querySelector('.selection-indicator');
+        const activeDot = card.querySelector('.indicator-dot');
+        if (activeInd && activeDot) {
+          activeInd.classList.add('bg-primary');
+          activeInd.classList.remove('bg-surface-container');
+          activeDot.classList.add('bg-white');
+          activeDot.classList.remove('bg-transparent');
+        }
+
+        const activeBtn = card.querySelector('button');
+        if (activeBtn) {
+          activeBtn.classList.add('bg-primary', 'text-on-primary');
+          activeBtn.classList.remove('bg-surface-container-high', 'text-on-surface');
+        }
+
+        const price = card.getAttribute('data-price');
+        const coins = card.getAttribute('data-coins');
+        if (payBtn) {
+          payBtn.innerHTML = `
+            <span class="material-symbols-outlined text-[20px]">bolt</span>
+            <span>Top-Up ${Number(coins).toLocaleString('en-IN')} Coins • ₹${price}</span>
+          `;
+        }
+      });
+    });
+  })();
+</script></main></body></html>

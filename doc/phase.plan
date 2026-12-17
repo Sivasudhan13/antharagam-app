@@ -1,0 +1,562 @@
+# ANTHARANGAM – COMPLETE END-TO-END MOBILE APP WORKFLOW
+
+## Project Objective
+
+Build a complete, production-quality mobile application named ANTHARANGAM (அந்தரங்கம்).
+
+Tagline: Real People. Anytime. Always Stay Anonymous.
+
+Build the application as a fully interconnected mobile application with two separate user roles:
+
+1. Male – Buys coins and makes audio/video calls.
+2. Female – Receives calls and earns money per minute.
+
+IMPORTANT:
+Do not build isolated screens or static UI designs. Build the complete application workflow with functional navigation, forms, validation, API integration, authentication, payment processing, calling functionality, and role-based access.
+
+---
+
+# PHASE 1: APPLICATION ARCHITECTURE
+
+Create the following main modules:
+
+1. Splash and Onboarding
+2. Authentication
+3. Role Selection
+4. Male Registration
+5. Female Registration and Verification
+6. Male Dashboard
+7. Female Dashboard
+8. Profile Management
+9. Coin Wallet
+10. Payment Integration
+11. Audio and Video Calling
+12. Call History
+13. Female Earnings
+14. Bank Account Management
+15. Withdrawal Management
+16. Notifications
+17. Help and Support
+18. Admin Management
+19. Privacy and Security
+
+Use reusable components and a scalable folder structure.
+
+# PHASE 2: USER ENTRY WORKFLOW
+
+Application Launch:
+- Display ANTHARANGAM logo.
+- Show premium splash animation.
+- Navigate to onboarding.
+
+Onboarding:
+- Welcome screen.
+- Privacy and anonymity introduction.
+- Explain audio/video calling.
+- Login and Get Started buttons.
+
+Authentication:
+- Google Login.
+- Phone authentication.
+- Truecaller Login where supported.
+- Secure session management.
+
+Role Selection:
+- Male User.
+- Female User.
+
+IMPORTANT:
+Save the selected role in the backend.
+Never allow users to access another role's dashboard or permissions without authorized verification.
+
+# PHASE 3: MALE USER WORKFLOW
+
+## Male Registration
+
+1. Upload profile picture.
+2. Enter name.
+3. Select language.
+4. Request location permission.
+5. Request notification permission.
+6. Save profile.
+7. Navigate to Male Dashboard.
+
+## Male Dashboard
+
+Display:
+- Coin balance.
+- Notifications.
+- Privacy and safety banner.
+- Popular profiles.
+- New profiles.
+- Online users.
+- Female profile cards.
+- Audio call button.
+- Video call button.
+- Random call button.
+
+Navigation:
+Home | Calls | Profile
+
+## Profile Interaction Workflow
+
+When clicking a profile:
+- Open profile details.
+- Show profile photo.
+- Display name and language.
+- Show online/offline status.
+- Display audio/video calling options.
+
+When clicking Audio Call:
+1. Check login status.
+2. Check available coin balance.
+3. Check female audio availability.
+4. Calculate the applicable call charge.
+5. Show call confirmation.
+6. Initiate call request.
+7. Notify the female user.
+8. Wait for acceptance.
+9. Start audio call.
+10. Deduct coins according to the actual connected duration.
+11. Update transaction history after the call ends.
+
+When clicking Video Call:
+Follow the same process using video-call pricing.
+
+If the female user rejects or does not answer, do not charge for an unconnected call.
+
+Random Call:
+- Find an eligible online user.
+- Match based on availability and language preferences.
+- Prevent duplicate active call requests.
+- Show matching status.
+- Initiate call after matching.
+
+# PHASE 4: MALE COIN WALLET WORKFLOW
+
+Wallet Dashboard:
+- Total coins.
+- Purchase history.
+- Available packages.
+
+Packages:
+- 40 Coins.
+- 120 Coins.
+- 250 Coins.
+- 500 Coins.
+- 1,000 Coins.
+- 2,000 Coins.
+
+Purchase Workflow:
+
+1. Select a coin package.
+2. Display package details.
+3. Display total amount.
+4. Enter phone number.
+5. Enter email address.
+6. Click Continue to Payment.
+7. Open Razorpay Checkout.
+8. Complete payment.
+9. Verify payment signature on backend.
+10. Update coin wallet only after successful verification.
+11. Save transaction record.
+12. Display success, failed, or pending screen.
+
+IMPORTANT:
+Never add coins based only on frontend payment success.
+Use server-side payment verification and webhook reconciliation.
+Prevent duplicate transactions and duplicate coin credits.
+
+# PHASE 5: FEMALE REGISTRATION WORKFLOW
+
+Registration Step 1:
+- Upload profile picture.
+- Select predefined avatar.
+- Enter profile information.
+
+Registration Step 2:
+- Phone number.
+- Date of birth.
+- Language selection.
+- Confirm 18+ eligibility.
+
+Registration Step 3:
+- Request microphone permission.
+- Explain voice recording purpose.
+- Obtain explicit recording consent.
+- Record voice sample.
+- Submit for verification.
+
+Voice recordings must not be used as the sole method of establishing gender or identity.
+
+Registration Step 4:
+Display verification status:
+- Pending.
+- Approved.
+- Rejected.
+
+Provide:
+- WhatsApp Support.
+- Email Support.
+- Resubmit Verification where permitted.
+
+Only approved and eligible accounts can receive monetized calls.
+
+# PHASE 6: FEMALE DASHBOARD WORKFLOW
+
+Dashboard:
+- Total earnings.
+- Available balance.
+- Total calls.
+- Total call duration.
+- Audio earnings.
+- Video earnings.
+- Recent transactions.
+- Notifications.
+
+Earning Rates:
+- Audio Call: ₹3 per connected minute.
+- Video Call: ₹8 per connected minute.
+
+Display the applicable rate and calculation transparently.
+
+Call Availability:
+
+Audio Call: Enable / Disable.
+Video Call: Enable / Disable.
+
+Save Settings.
+
+When disabled:
+- Do not send incoming calls of that type.
+- Remove the user from matching for that call type.
+
+Navigation:
+Home | Calls | Profile
+
+Provide Earnings and Withdraw shortcuts on the dashboard.
+
+# PHASE 7: INCOMING AND OUTGOING CALL WORKFLOW
+
+Incoming Call:
+
+1. Male initiates call.
+2. Backend validates wallet balance and female availability.
+3. Generate unique call ID.
+4. Send real-time incoming call notification.
+5. Display incoming call screen.
+6. Show caller photo and name.
+7. Show audio/video call type.
+8. Display Accept and Decline buttons.
+
+Accept:
+- Establish audio/video connection.
+- Start connected call timer.
+- Start billing and earning calculation.
+- Update both user interfaces.
+
+Decline:
+- End call request.
+- Notify caller.
+- No call charge.
+
+During Call:
+- Mute.
+- Speaker.
+- Camera on/off.
+- Switch camera.
+- End call.
+- Call duration.
+
+Call End:
+- Calculate actual connected duration.
+- Calculate male coin deduction.
+- Calculate female earnings.
+- Apply platform commission.
+- Update both wallets through an atomic backend transaction.
+- Save call history.
+- Display call summary.
+
+Handle:
+- Network disconnection.
+- Reconnection.
+- Missed calls.
+- User blocking.
+- Call cancellation.
+- Insufficient coins.
+- Duplicate call requests.
+
+# PHASE 8: FEMALE EARNINGS WORKFLOW
+
+Earnings Dashboard:
+
+Display:
+- Lifetime earnings.
+- Available balance.
+- Pending balance.
+- Total audio earnings.
+- Total video earnings.
+- Earnings history.
+
+Transaction History:
+- Date.
+- Caller reference.
+- Call type.
+- Duration.
+- Gross earnings.
+- Platform commission.
+- Net earnings.
+
+Maintain an auditable transaction ledger.
+
+Never allow users to modify their wallet balances directly from the frontend.
+
+# PHASE 9: BANK DETAILS WORKFLOW
+
+Bank Registration Form:
+- Account holder name.
+- Bank name.
+- Account number.
+- Confirm account number.
+- IFSC code.
+- Branch name.
+- Account type.
+- PAN number.
+- PAN card image upload.
+
+Validation:
+- Validate required fields.
+- Validate account number.
+- Validate IFSC.
+- Verify bank ownership where supported.
+- Securely store sensitive information.
+- Mask account numbers in the UI.
+
+Save Bank Details.
+
+# PHASE 10: WITHDRAWAL WORKFLOW
+
+Withdrawal Dashboard:
+
+Display:
+- Available balance.
+- Minimum withdrawal ₹100.
+- Enter withdrawal amount.
+- Selected bank account.
+
+Withdrawal Process:
+
+1. Enter amount.
+2. Validate minimum withdrawal.
+3. Check available balance.
+4. Display confirmation.
+5. Show bank account details.
+6. Submit withdrawal request.
+7. Reserve the requested amount.
+8. Create withdrawal transaction.
+9. Send request to admin.
+10. Admin reviews request.
+11. Approve or reject.
+12. Update withdrawal status.
+13. Notify female user.
+
+Statuses:
+- Requested.
+- Under Review.
+- Processing.
+- Paid.
+- Rejected.
+
+Display:
+"Your withdrawal request will be processed within 24 hours, subject to verification and payment processing."
+
+Do not display Paid until the payout provider or admin has confirmed the actual transfer.
+
+# PHASE 11: CALL HISTORY WORKFLOW
+
+Both roles:
+
+Tabs:
+- Recent.
+- Favourite.
+- Blocked.
+
+Display:
+- User photo.
+- User name.
+- Call type.
+- Date.
+- Duration.
+- Call status.
+
+Actions:
+- Search.
+- Add to favourites.
+- Block user.
+- Report user.
+- View call details.
+
+# PHASE 12: PROFILE MANAGEMENT
+
+Male Profile:
+- Profile photo.
+- Name.
+- Email.
+- Language.
+- Coin balance.
+- Purchase history.
+- Help and support.
+- Terms and conditions.
+- Privacy policy.
+- Delete account.
+- Logout.
+
+Female Profile:
+- Profile details.
+- Verification status.
+- Bank details.
+- Earnings.
+- Withdrawal history.
+- Call history.
+- Help and support.
+- Terms and conditions.
+- Privacy policy.
+- Delete account.
+- Logout.
+
+# PHASE 13: ADMIN DASHBOARD
+
+Build a separate secure web-based admin panel.
+
+Admin Modules:
+
+1. Dashboard Analytics.
+2. Male Users Management.
+3. Female Users Management.
+4. Female Verification Management.
+5. Profile Management.
+6. Call Monitoring Metadata.
+7. Payment Transactions.
+8. Coin Transactions.
+9. Earnings Management.
+10. Withdrawal Requests.
+11. Bank Verification.
+12. User Reports.
+13. Blocked Users.
+14. Support Tickets.
+15. Platform Settings.
+
+Admin Actions:
+- Approve or reject female verification.
+- Suspend or reactivate accounts.
+- Review payment transactions.
+- Review withdrawal requests.
+- Manage user reports.
+- Review transaction disputes.
+- Configure call rates.
+- Configure coin packages.
+
+Use role-based admin permissions and maintain an audit log.
+
+Do not expose private calls, voice recordings, bank information, or sensitive personal data to unauthorized administrators.
+
+# PHASE 14: NOTIFICATION WORKFLOW
+
+Implement:
+- Incoming call notification.
+- Missed call notification.
+- Payment success notification.
+- Payment failure notification.
+- Coin credit notification.
+- Earnings notification.
+- Withdrawal status notification.
+- Verification status notification.
+- Account security notification.
+
+Use push notifications and in-app notifications.
+
+# PHASE 15: APPLICATION SECURITY
+
+Implement:
+- Secure authentication.
+- Backend role-based access control.
+- JWT/session management.
+- Input validation.
+- Rate limiting.
+- Payment signature verification.
+- Secure wallet ledger.
+- Duplicate transaction prevention.
+- Account blocking.
+- User reporting.
+- Consent-based microphone and camera permissions.
+- Data deletion workflow.
+- Account security alerts.
+- Age eligibility checks.
+
+Keep user anonymity protected while maintaining appropriate identity, payment, safety, and legal compliance requirements.
+
+# PHASE 16: UI/UX IMPLEMENTATION
+
+Design System:
+- Deep purple.
+- Black.
+- Dark navy.
+- Violet gradients.
+- Subtle pink highlights.
+- Premium rounded cards.
+- Modern typography.
+- Smooth animations.
+- Elegant bottom navigation.
+
+Create reusable:
+- Buttons.
+- Profile cards.
+- Wallet cards.
+- Earnings cards.
+- Form components.
+- Confirmation dialogs.
+- Loading indicators.
+- Empty states.
+- Error screens.
+- Success screens.
+
+Ensure responsive Android and iOS layouts.
+
+# PHASE 17: FINAL END-TO-END TESTING
+
+Test these complete journeys:
+
+JOURNEY A – MALE USER
+
+Launch → Onboarding → Login → Male Selection → Registration → Home → Select Female Profile → Buy Coins → Razorpay Payment → Wallet Updated → Audio/Video Call → Call Completed → Coins Deducted → Call History Updated.
+
+JOURNEY B – FEMALE USER
+
+Launch → Onboarding → Login → Female Selection → Registration → Voice Consent → Verification → Approval → Dashboard → Enable Calls → Receive Call → Accept → Complete Call → Earnings Updated → Add Bank Details → Request Withdrawal → Admin Approval → Payment Completed.
+
+JOURNEY C – FAILED PAYMENT
+
+Select Package → Razorpay → Payment Failed → No Coins Added → Retry Payment.
+
+JOURNEY D – MISSED CALL
+
+Male Requests Call → Female Does Not Answer → Call Ends → No Charge → Missed Call History Updated.
+
+JOURNEY E – WITHDRAWAL
+
+Female Earnings → Enter Withdrawal Amount → Validation → Confirm → Admin Review → Approve → Payout Processing → Payment Confirmation.
+
+FINAL DEVELOPMENT INSTRUCTIONS:
+
+1. Build the application module by module.
+2. Maintain consistent architecture.
+3. Connect every frontend screen to the correct backend API.
+4. Implement actual database persistence.
+5. Use realistic sample data only for development previews.
+6. Never simulate successful real payments or payouts.
+7. Do not leave non-functional buttons.
+8. Implement proper loading, success, error, and empty states.
+9. Test both user roles independently.
+10. Ensure the entire user journey works from registration to calling, payments, earnings, and withdrawals.
+
+The final output must be a complete, interconnected, secure, production-ready ANTHARANGAM mobile application with a separate admin dashboard.

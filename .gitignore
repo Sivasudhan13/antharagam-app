@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment & Secrets
+.env
+.env.*
+*.env
+*firebase-adminsdk*.json
+*firebase-service-account*.json
+google-services(*).json
+
+# Logs & Debug outputs
+*.log
+*_err.txt
+*_out.txt
+logcat*.txt
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs & Binaries
+*.apk
+*.aab
+*.ipa
+*.exe
+*.zip
+dist/
+build/
+**/build/
+**/.cxx/
+**/.gradle/
+.expo/
+android/app/build/
+ios/build/
+
+# Temporary & Tooling directories
+tmp/
+.worktrees/
+.agents/
+agora-cli/
+nul
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

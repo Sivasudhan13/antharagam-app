@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1200, initial-scale=1.0">
+  <title>Joyful Connection — Landscape Feature Banner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            tamil: ['"Noto Sans Tamil"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#FAF5FF',
+              100: '#F3E8FF',
+              200: '#E9D5FF',
+              300: '#D8B4FE',
+              400: '#C084FC',
+              500: '#A855F7',
+              600: '#9333EA',
+              700: '#7E22CE',
+              800: '#6B21A8',
+              900: '#581C87',
+              950: '#3B0764',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #0b0714;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+    .banner-container {
+      width: 1200px;
+      height: 675px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 28px;
+      box-shadow: 0 35px 80px -15px rgba(126, 34, 206, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.12);
+      background: linear-gradient(135deg, #120924 0%, #1a0e36 40%, #0d061c 100%);
+    }
+    .glow-sphere {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      pointer-events: none;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .text-gradient {
+      background: linear-gradient(135deg, #FFFFFF 20%, #E9D5FF 60%, #C084FC 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .text-gradient-gold {
+      background: linear-gradient(135deg, #FFFBEB 0%, #FDE68A 60%, #F59E0B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="p-8">
+
+  <div class="banner-container flex flex-row">
+    <!-- Ambient Glows -->
+    <div class="glow-sphere w-[500px] h-[500px] bg-purple-600/30 -top-24 -left-20"></div>
+    <div class="glow-sphere w-[600px] h-[600px] bg-fuchsia-600/20 -bottom-32 right-10"></div>
+    <div class="glow-sphere w-[350px] h-[350px] bg-indigo-500/25 top-1/3 left-1/3"></div>
+
+    <!-- Background Grid Lines subtle watermark -->
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-purple-900/20 via-transparent to-transparent pointer-events-none"></div>
+
+    <!-- LEFT CONTENT AREA: Brand, Headlines, Tag, Value Props -->
+    <div class="w-[50%] h-full flex flex-col justify-between p-12 z-10 relative">
+      <!-- Top Brand Row -->
+      <div>
+        <div class="flex items-center gap-3">
+          <!-- Logo Emblem -->
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-purple-600 to-fuchsia-500 flex items-center justify-center shadow-lg shadow-purple-600/40 border border-white/20">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-2xl font-extrabold tracking-tight text-white font-sans">ANTHARANGAM</span>
+              <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-purple-500/25 text-purple-200 border border-purple-400/30 font-tamil">அந்தரங்கம்</span>
+            </div>
+            <p class="text-[11px] font-medium tracking-wider uppercase text-purple-300/80">Private Audio & Video Sanctuary</p>
+          </div>
+        </div>
+
+        <!-- Highlighting Tag: Secure Joyful Connection -->
+        <div class="mt-7 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-card border border-purple-400/30 shadow-inner">
+          <span class="flex h-2.5 w-2.5 relative">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+          </span>
+          <span class="text-xs font-bold tracking-wide uppercase text-white/95 flex items-center gap-1.5">
+            <svg class="w-3.5 h-3.5 text-purple-300" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd" />
+            </svg>
+            Secure, Joyful Connection
+          </span>
+          <span class="text-[10px] text-purple-200/60 font-semibold">• 100% Peer-to-Peer</span>
+        </div>
+
+        <!-- Main Headline -->
+        <h1 class="mt-4 text-[42px] leading-[1.12] font-extrabold tracking-tight text-gradient">
+          Heartfelt Conversations.<br>
+          <span class="text-gradient">Zero Judgment, Total Privacy.</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="mt-3.5 text-sm leading-relaxed text-purple-100/75 max-w-[460px]">
+          Connect face-to-face with genuine, caring listeners who understand you. Enjoy uninterrupted, end-to-end encrypted video calls designed for authentic happiness and peaceful minds.
+        </p>
+      </div>
+
+      <!-- Bottom Trust Metrics & CTA -->
+      <div class="space-y-5">
+        <!-- Feature Chips -->
+        <div class="grid grid-cols-2 gap-2.5 max-w-[470px]">
+          <div class="flex items-center gap-2 px-3 py-2 rounded-xl glass-card">
+            <div class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <span class="text-xs font-semibold text-white/90">E2E Video Encrypted</span>
+          </div>
+
+          <div class="flex items-center gap-2 px-3 py-2 rounded-xl glass-card">
+            <div class="w-6 h-6 rounded-lg bg-purple-500/20 text-purple-300 flex items-center justify-center shrink-0">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+            </div>
+            <span class="text-xs font-semibold text-white/90">Zero Number Leakage</span>
+          </div>
+
+          <div class="flex items-center gap-2 px-3 py-2 rounded-xl glass-card">
+            <div class="w-6 h-6 rounded-lg bg-pink-500/20 text-pink-300 flex items-center justify-center shrink-0">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+            <span class="text-xs font-semibold text-white/90">Friendly Verified Hosts</span>
+          </div>
+
+          <div class="flex items-center gap-2 px-3 py-2 rounded-xl glass-card">
+            <div class="w-6 h-6 rounded-lg bg-blue-500/20 text-blue-300 flex items-center justify-center shrink-0">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            </div>
+            <span class="text-xs font-semibold text-white/90">Instant 1-Tap Connect</span>
+          </div>
+        </div>
+
+        <!-- Action Row -->
+        <div class="flex items-center gap-4 pt-1">
+          <button class="px-6 py-3.5 rounded-full bg-gradient-to-r from-purple-500 via-purple-600 to-fuchsia-600 text-white font-bold text-sm tracking-wide shadow-lg shadow-purple-600/50 hover:brightness-110 transition flex items-center gap-2.5 border border-white/20">
+            <span>Connect Joyfully Now</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+          </button>
+          
+          <div class="flex items-center gap-2 pl-2">
+            <div class="flex text-amber-400">
+              ★★★★★
+            </div>
+            <span class="text-xs font-semibold text-purple-200">4.9/5 Rating</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT VISUAL AREA: Two Mobile Phones in 3D Interacting in Video Call -->
+    <div class="w-[50%] h-full relative overflow-hidden flex items-center justify-center">
+      <!-- 3D Phones Visual asset generated specifically for this banner -->
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgJ0LvXvYYVSlNJOnSbjhUu5EeUzd2WVnZPSs0FhjxDIyuzXa_JZqU_RCTYZcrhclIDaBeWg7MkwFgITZUqGSkj7BSLALnZoDHH2gJeZtr-5k9O3cEjTfXKJ0SLx7Hjrj0P2SXGjeMmiU9tBOx6uI4h35_hpv16dt_gJxyCPaeOrEp3V-vECNXTTs4m_N3dFUtQzVpL6KFvsI9lIzb0vqiO8bUcn_y3KxF-XY4oQ0" alt="Two phones side by side video call showing happy female and male users" class="w-full h-full object-cover object-center scale-[1.04] transition duration-700 hover:scale-[1.06]" />
+
+      <!-- Soft gradient vignette blend between left content and image -->
+      <div class="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-[#120924] to-transparent pointer-events-none"></div>
+      
+      <!-- Top Floating Security Badge Overlay -->
+      <div class="absolute top-8 right-8 glass-card px-3.5 py-1.5 rounded-full flex items-center gap-2 shadow-xl border border-white/15">
+        <div class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></div>
+        <span class="text-[11px] font-bold text-white tracking-wide uppercase">256-Bit TLS Call Security</span>
+      </div>
+
+      <!-- Bottom Floating Call Status Overlay Pill -->
+      <div class="absolute bottom-8 right-8 glass-card px-4 py-2 rounded-2xl flex items-center gap-3 shadow-2xl border border-white/15 bg-black/40 backdrop-blur-xl">
+        <div class="w-8 h-8 rounded-full bg-purple-500/30 flex items-center justify-center text-purple-300">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 4V3z"></path></svg>
+        </div>
+        <div>
+          <div class="text-[11px] font-bold text-white leading-tight">Live P2P Connection</div>
+          <div class="text-[10px] text-purple-300 font-medium">Crystal HD Audio & Video</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+node_modules/
+.env
+logs/
+uploads/
+*.log
+
+# Firebase service account (never commit)
+firebase-service-account.json
+*-adminsdk-*.json
+
+# Firebase service account config folder (never commit)
+config/firebase-service-account.json

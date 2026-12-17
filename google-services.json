@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "920621770934",
+    "project_id": "anthapuram-51a4f",
+    "storage_bucket": "anthapuram-51a4f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920621770934:android:1d52178e8768f4af5c1e17",
+        "android_client_info": {
+          "package_name": "com.antharangam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "920621770934-uiiuar1hum8mldkvjumlo61jmr6m6njo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEvWZuzfuNGjxxo1OZRJUAGyrd-W6oBr4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "920621770934-uiiuar1hum8mldkvjumlo61jmr6m6njo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

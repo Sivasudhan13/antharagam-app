@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface": "#181445", "primary-container": "#7c3aed", "secondary": "#674bb5", "outline": "#7b7487", "on-tertiary-fixed-variant": "#46464e", "error-container": "#ffdad6", "surface-container-high": "#e9e5ff", "tertiary-fixed": "#e4e1eb", "surface-dim": "#dad6ff", "primary": "#630ed4", "on-background": "#181445", "secondary-fixed": "#e8ddff", "surface-container-lowest": "#ffffff", "tertiary": "#4f4e56", "on-secondary-fixed": "#21005e", "surface-variant": "#e3dfff", "on-primary-fixed": "#25005a", "on-error-container": "#93000a", "on-tertiary-fixed": "#1b1b22", "inverse-primary": "#d2bbff", "outline-variant": "#ccc3d8", "surface-bright": "#fcf8ff", "tertiary-fixed-dim": "#c7c5cf", "on-secondary-container": "#3f1e8c", "on-tertiary-container": "#e8e5ef", "on-primary": "#ffffff", "inverse-on-surface": "#f3eeff", "background": "#fcf8ff", "on-secondary": "#ffffff", "surface": "#fcf8ff", "surface-container-low": "#f6f2ff", "on-secondary-fixed-variant": "#4f319c", "surface-tint": "#732ee4", "secondary-container": "#ab8ffe", "primary-fixed": "#eaddff", "on-primary-fixed-variant": "#5a00c6", "on-primary-container": "#ede0ff", "error": "#ba1a1a", "surface-container": "#efebff", "surface-container-highest": "#e3dfff", "on-surface-variant": "#4a4455", "on-error": "#ffffff", "tertiary-container": "#67666e", "inverse-surface": "#2d2a5b", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#cebdff", "primary-fixed-dim": "#d2bbff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin": "3rem", "space-xl": "2.5rem", "margin-mobile": "1.25rem", "gutter-mobile": "1rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem", "gutter": "1.5rem", "space-sm": "0.5rem" }, fontFamily: { "headline-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "display-mobile": ["Plus Jakarta Sans"], "display": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.015em", fontWeight: "600" }], "headline-lg-mobile": ["26px", { lineHeight: "34px", letterSpacing: "-0.015em", fontWeight: "600" }], "label-lg": ["15px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-md": ["22px", { lineHeight: "30px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }], "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }], "label-sm": ["11px", { lineHeight: "16px", letterSpacing: "0.03em", fontWeight: "600" }], "body-md": ["15px", { lineHeight: "24px", fontWeight: "400" }], "display-mobile": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }], "display": ["44px", { lineHeight: "52px", letterSpacing: "-0.02em", fontWeight: "700" }], "label-md": ["13px", { lineHeight: "18px", fontWeight: "500" }] } } } }</script><style>@layer base { html, body { width: 100%; margin: 0; padding: 0; background-color: #fcf8ff; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter-mobile flex items-center justify-between"><button aria-label="Go back" class="min-w-[44px] min-h-[44px] -ml-2 flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><div class="flex flex-col items-center justify-center"><span class="font-label-sm text-label-sm tracking-widest uppercase text-primary font-bold">ANTHARANGAM</span><h1 class="font-label-lg text-label-lg text-on-surface font-semibold">Checkout Payment</h1></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 bg-surface pb-safe"><div class="flex flex-col w-full">
+<!-- Privacy Floating Notification & Quick Stats -->
+<div class="px-margin-mobile pt-3 pb-2">
+<div class="bg-surface-container-low rounded-xl p-3 flex items-center justify-between shadow-sm">
+<div class="flex items-center space-x-2">
+<div class="w-7 h-7 rounded-full bg-primary-container/15 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">enhanced_encryption</span>
+</div>
+<div>
+<div class="flex items-center space-x-1.5">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">End-to-End Encrypted</span>
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+</div>
+<p class="font-label-sm text-[10px] text-on-surface-variant leading-none mt-0.5">Zero audio logs retained</p>
+</div>
+</div>
+<div class="bg-surface-container-highest px-2.5 py-1 rounded-full flex items-center space-x-1">
+<span class="material-symbols-outlined text-primary text-[14px]">shield</span>
+<span class="font-label-sm text-[10px] text-primary font-semibold">P2P Peer Vault</span>
+</div>
+</div>
+</div>
+<!-- Search Bar & Filter Strip -->
+<div class="px-margin-mobile py-2">
+<div class="flex items-center space-x-2">
+<div class="flex-1 bg-surface-container-lowest rounded-xl flex items-center px-3 py-2 shadow-sm focus-within:shadow-md transition-all">
+<span class="material-symbols-outlined text-outline text-[20px] mr-2">search</span>
+<input class="w-full bg-transparent border-none outline-none font-body-sm text-body-sm text-on-surface placeholder:text-outline/70 focus:ring-0 p-0" id="callerSearchInput" placeholder="Search by caller name or ID..." type="text"/>
+<button aria-label="Clear search" class="text-outline hover:text-on-surface p-1 transition-colors" id="clearSearchBtn" onclick="document.getElementById('callerSearchInput').value = '';" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<button aria-label="Open filter options" class="w-11 h-11 bg-surface-container-high rounded-xl flex items-center justify-center text-primary hover:bg-surface-container-highest transition-colors shadow-sm flex-shrink-0" type="button">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Segmented Tabs Switcher -->
+<div class="px-margin-mobile py-2.5">
+<div class="bg-surface-container-high p-1 rounded-xl flex items-center justify-between relative">
+<button class="flex-1 py-2 rounded-lg font-label-md text-label-md flex items-center justify-center space-x-1.5 transition-all bg-primary-container text-on-primary shadow-sm" id="tabRecent" onclick="switchCallTab('recent')" type="button">
+<span>Recent Calls</span>
+<span class="bg-white/20 text-white font-label-sm text-[11px] px-1.5 py-0.2 rounded-full">24</span>
+</button>
+<button class="flex-1 py-2 rounded-lg font-label-md text-label-md flex items-center justify-center space-x-1.5 transition-all text-on-surface-variant hover:text-on-surface" id="tabBlocked" onclick="switchCallTab('blocked')" type="button">
+<span>Blocked</span>
+<span class="bg-surface-dim text-on-surface font-label-sm text-[11px] px-1.5 py-0.2 rounded-full">2</span>
+</button>
+</div>
+</div>
+<!-- Recent Call Logs List Container -->
+<div class="px-margin-mobile py-1 space-y-3 flex flex-col" id="recentCallsSection">
+<!-- Call Record Item 1: Audio Call -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex items-center space-x-3 min-w-0">
+<div class="relative w-12 h-12 rounded-xl overflow-hidden bg-surface-variant flex-shrink-0 shadow-inner">
+<img alt="Masked Caller Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBtGP3k5vA91zTyquKmX3xE982uMn11JYyDqgA34XNM2yQHcQ9F6I2TWnZmy3iRBFnZhkZb11BL9PpQzxmWuv5_wwHLAhtLVGWSMsvug7isyjiy9DtCwrXozBrmA-Y7_QeGohd5VAV6ReovA4wrsRUxiIgaT_EMOT6CGoXoOUtiFkurBy27nhHoeHGMW86IauufM4wJIIBLpNN1RTucV9QVf9-1hiR4n8hXjhQ_7a48"/>
+<div class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-primary-container rounded-tl-md flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-on-primary">call</span>
+</div>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center space-x-1.5 truncate">
+<span class="font-label-lg text-label-lg text-on-surface truncate font-semibold">Karthik R.</span>
+<span class="font-label-sm text-label-sm text-outline flex-shrink-0">#USR-8821</span>
+</div>
+<div class="flex items-center space-x-2 mt-0.5">
+<span class="flex items-center text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] mr-1">call_received</span>
+<span>Incoming</span>
+</span>
+<span class="text-outline text-[12px]">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Today, 04:15 PM</span>
+</div>
+</div>
+</div>
+<!-- Duration & Reward -->
+<div class="flex flex-col items-end flex-shrink-0 pl-2">
+<span class="font-label-md text-label-md text-primary font-semibold">+₹144.00</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">18 mins</span>
+</div>
+</div>
+<!-- Quick Action Row -->
+<div class="mt-3 pt-2.5 bg-surface-container-low -mx-3.5 -mb-3.5 px-3.5 py-2 flex items-center justify-between rounded-b-xl">
+<div class="flex items-center space-x-1.5">
+<span class="bg-primary/10 text-primary px-2 py-0.5 rounded-full font-label-sm text-[11px] font-semibold">HD Audio</span>
+<span class="text-on-surface-variant font-body-sm text-[11px]">Lossless P2P</span>
+</div>
+<div class="flex items-center space-x-2">
+<button aria-label="Call back Karthik R." class="h-8 px-3 rounded-lg bg-primary-container text-on-primary flex items-center space-x-1 font-label-sm text-label-sm shadow-sm hover:opacity-95 active:scale-95 transition-all" onclick="triggerQuickCall('audio', 'Karthik R.')" type="button">
+<span class="material-symbols-outlined text-[15px]">call</span>
+<span>Call Back</span>
+</button>
+<button aria-label="More actions for Karthik R." class="w-8 h-8 rounded-lg bg-surface-container-highest text-on-surface flex items-center justify-center hover:bg-surface-variant transition-colors" onclick="toggleContextMenu('menu1')" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Action Context Drawer (Dropdown) -->
+<div class="hidden absolute right-3 bottom-12 w-44 bg-surface-container-lowest rounded-xl shadow-xl p-1.5 z-20 space-y-1" id="menu1">
+<button class="w-full text-left px-2.5 py-1.5 text-on-surface hover:bg-surface-container-high rounded-lg font-label-sm text-label-sm flex items-center space-x-2" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">badge</span>
+<span>View Alias Card</span>
+</button>
+<button class="w-full text-left px-2.5 py-1.5 text-on-surface hover:bg-surface-container-high rounded-lg font-label-sm text-label-sm flex items-center space-x-2" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">flag</span>
+<span>Report Caller</span>
+</button>
+<button class="w-full text-left px-2.5 py-1.5 text-error hover:bg-error-container/30 rounded-lg font-label-sm text-label-sm flex items-center space-x-2" onclick="blockUserFromItem(this, 'Karthik R.')" type="button">
+<span class="material-symbols-outlined text-[16px] text-error">block</span>
+<span>Block Contact</span>
+</button>
+</div>
+</div>
+<!-- Call Record Item 2: Video Call -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex items-center space-x-3 min-w-0">
+<div class="relative w-12 h-12 rounded-xl overflow-hidden bg-surface-variant flex-shrink-0 shadow-inner">
+<img alt="Masked Caller Cat Visor" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrApHat1VghpXAWzlyzjon-2YsM-rLcU6UkS-lcHfPt28-eE_SUWWPFb1zRYzDH-x0gObILYp8dfxko4WXNdOKNyZR31iMILwHFVrxKGEdCNFaGIVK4-5U3Tz2BN0yx5L1vPqorRYZKYQMobVH7y0S5biZiqZTp6BJg0yvi0RknQipd2IE1Sn1WkMb4_eBQ5nejzdlWCMaTzvH_XFTi2FkM-BZTBLOQDFBhYA0ASMLl6"/>
+<div class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-secondary-container rounded-tl-md flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-on-secondary-container">videocam</span>
+</div>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center space-x-1.5 truncate">
+<span class="font-label-lg text-label-lg text-on-surface truncate font-semibold">Anand K.</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[10px] px-1.5 py-0.5 rounded-full font-bold flex-shrink-0">VIP HOST</span>
+</div>
+<div class="flex items-center space-x-2 mt-0.5">
+<span class="flex items-center text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] mr-1">call_made</span>
+<span>Outgoing</span>
+</span>
+<span class="text-outline text-[12px]">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Today, 01:30 PM</span>
+</div>
+</div>
+</div>
+<!-- Duration & Reward -->
+<div class="flex flex-col items-end flex-shrink-0 pl-2">
+<span class="font-label-md text-label-md text-secondary font-semibold">280 Coins</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">34 mins</span>
+</div>
+</div>
+<!-- Quick Action Row -->
+<div class="mt-3 pt-2.5 bg-surface-container-low -mx-3.5 -mb-3.5 px-3.5 py-2 flex items-center justify-between rounded-b-xl">
+<div class="flex items-center space-x-1.5">
+<span class="bg-secondary/10 text-secondary px-2 py-0.5 rounded-full font-label-sm text-[11px] font-semibold">Encrypted Video</span>
+<span class="text-on-surface-variant font-body-sm text-[11px]">Blur Applied</span>
+</div>
+<div class="flex items-center space-x-2">
+<button aria-label="Video call back Anand K." class="h-8 px-3 rounded-lg bg-secondary text-on-secondary flex items-center space-x-1 font-label-sm text-label-sm shadow-sm hover:opacity-95 active:scale-95 transition-all" onclick="triggerQuickCall('video', 'Anand K.')" type="button">
+<span class="material-symbols-outlined text-[15px]">videocam</span>
+<span>Video Call</span>
+</button>
+<button aria-label="More actions for Anand K." class="w-8 h-8 rounded-lg bg-surface-container-highest text-on-surface flex items-center justify-center hover:bg-surface-variant transition-colors" onclick="toggleContextMenu('menu2')" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<div class="hidden absolute right-3 bottom-12 w-44 bg-surface-container-lowest rounded-xl shadow-xl p-1.5 z-20 space-y-1" id="menu2">
+<button class="w-full text-left px-2.5 py-1.5 text-on-surface hover:bg-surface-container-high rounded-lg font-label-sm text-label-sm flex items-center space-x-2" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">badge</span>
+<span>View Alias Card</span>
+</button>
+<button class="w-full text-left px-2.5 py-1.5 text-on-surface hover:bg-surface-container-high rounded-lg font-label-sm text-label-sm flex items-center space-x-2" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">flag</span>
+<span>Report Caller</span>
+</button>
+<button class="w-full text-left px-2.5 py-1.5 text-error hover:bg-error-container/30 rounded-lg font-label-sm text-label-sm flex items-center space-x-2" onclick="blockUserFromItem(this, 'Anand K.')" type="button">
+<span class="material-symbols-outlined text-[16px] text-error">block</span>
+<span>Block Contact</span>
+</button>
+</div>
+</div>
+<!-- Call Record Item 3: Missed Call -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex items-center space-x-3 min-w-0">
+<div class="relative w-12 h-12 rounded-xl overflow-hidden bg-surface-variant flex-shrink-0 shadow-inner">
+<img alt="Masked Caller Amethyst Visor" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrAq84z17JpzWf2Yb-Bq0t54f4bKLcEMHQYLi0dp2zeRDmaOejTiLtFGF7bQXpqEifQtinnVf411aOuuYa7C6yWGdsRyJznnD0izfWuEfBWuASjGNdBTqiGkGSPtV1_4XLmgBqTLa6nOXWltC5nXoBO-_6voH1Sbgb3KFc0yoZ7I1kAIkeM4jhl6MjIIEG8JuH0kTTR9DvkSd1p3YD3jYRrBAayp2Ed1P7JZsmwb2llJ"/>
+<div class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-error rounded-tl-md flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-on-error">call_missed</span>
+</div>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center space-x-1.5 truncate">
+<span class="font-label-lg text-label-lg text-on-surface truncate font-semibold">Suresh M.</span>
+<span class="font-label-sm text-label-sm text-outline flex-shrink-0">Masked</span>
+</div>
+<div class="flex items-center space-x-2 mt-0.5">
+<span class="flex items-center text-error font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[15px] mr-1">phone_missed</span>
+<span>Missed Call</span>
+</span>
+<span class="text-outline text-[12px]">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Yesterday, 10:45 PM</span>
+</div>
+</div>
+</div>
+<!-- Duration & Status -->
+<div class="flex flex-col items-end flex-shrink-0 pl-2">
+<span class="bg-error-container text-on-error-container px-2 py-0.5 rounded-full font-label-sm text-[11px] font-semibold">Unanswered</span>
+<span class="font-body-sm text-[12px] text-outline mt-0.5">0 sec</span>
+</div>
+</div>
+<!-- Quick Action Row -->
+<div class="mt-3 pt-2.5 bg-surface-container-low -mx-3.5 -mb-3.5 px-3.5 py-2 flex items-center justify-between rounded-b-xl">
+<div class="flex items-center space-x-1.5">
+<span class="bg-error/10 text-error px-2 py-0.5 rounded-full font-label-sm text-[11px] font-semibold">2 Rings</span>
+<span class="text-on-surface-variant font-body-sm text-[11px]">Auto Disconnected</span>
+</div>
+<div class="flex items-center space-x-2">
+<button aria-label="Call back Suresh M." class="h-8 px-3 rounded-lg bg-primary-container text-on-primary flex items-center space-x-1 font-label-sm text-label-sm shadow-sm hover:opacity-95 active:scale-95 transition-all" onclick="triggerQuickCall('audio', 'Suresh M.')" type="button">
+<span class="material-symbols-outlined text-[15px]">call</span>
+<span>Return Call</span>
+</button>
+<button aria-label="More actions for Suresh M." class="w-8 h-8 rounded-lg bg-surface-container-highest text-on-surface flex items-center justify-center hover:bg-surface-variant transition-colors" onclick="toggleContextMenu('menu3')" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<div class="hidden absolute right-3 bottom-12 w-44 bg-surface-container-lowest rounded-xl shadow-xl p-1.5 z-20 space-y-1" id="menu3">
+<button class="w-full text-left px-2.5 py-1.5 text-on-surface hover:bg-surface-container-high rounded-lg font-label-sm text-label-sm flex items-center space-x-2" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">badge</span>
+<span>View Alias Card</span>
+</button>
+<button class="w-full text-left px-2.5 py-1.5 text-on-surface hover:bg-surface-container-high rounded-lg font-label-sm text-label-sm flex items-center space-x-2" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">flag</span>
+<span>Report Caller</span>
+</button>
+<button class="w-full text-left px-2.5 py-1.5 text-error hover:bg-error-container/30 rounded-lg font-label-sm text-label-sm flex items-center space-x-2" onclick="blockUserFromItem(this, 'Suresh M.')" type="button">
+<span class="material-symbols-outlined text-[16px] text-error">block</span>
+<span>Block Contact</span>
+</button>
+</div>
+</div>
+<!-- Call Record Item 4: Completed Long Video Call -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex items-center space-x-3 min-w-0">
+<div class="relative w-12 h-12 rounded-xl overflow-hidden bg-surface-variant flex-shrink-0 shadow-inner">
+<img alt="Masked Persona Chrome Visor" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrAQsoYJluWz-w--kTIlKAvEbvvFmVKpYTWRm71Fc7MUWtOMFnSOlyLGJxpBipFId1dWdZfg1LWf_xEnxHfHci87pEn8cGMjmph586yoK-WrsYsfnrJw4pB3lZoOxgYV_AwXukIVqWhwjur41aV5i8uCNkbpeq602o21GT1UZaAg08ECEj7V0QC72hr_VxlZ3m5lPcl-foeTOZLEq6O4Mx7wOz3YcQvgCa5XFQeZwR47"/>
+<div class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-primary-container rounded-tl-md flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-on-primary">videocam</span>
+</div>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center space-x-1.5 truncate">
+<span class="font-label-lg text-label-lg text-on-surface truncate font-semibold">Priya V.</span>
+<span class="bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-[10px] px-1.5 py-0.5 rounded-full font-bold flex-shrink-0">VERIFIED</span>
+</div>
+<div class="flex items-center space-x-2 mt-0.5">
+<span class="flex items-center text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] mr-1">done_all</span>
+<span>Completed</span>
+</span>
+<span class="text-outline text-[12px]">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">24 Oct, 08:20 PM</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0 pl-2">
+<span class="font-label-md text-label-md text-primary font-semibold">+₹336.00</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">42 mins</span>
+</div>
+</div>
+<!-- Quick Action Row -->
+<div class="mt-3 pt-2.5 bg-surface-container-low -mx-3.5 -mb-3.5 px-3.5 py-2 flex items-center justify-between rounded-b-xl">
+<div class="flex items-center space-x-1.5">
+<span class="bg-primary/10 text-primary px-2 py-0.5 rounded-full font-label-sm text-[11px] font-semibold">Double Encrypted</span>
+<span class="text-on-surface-variant font-body-sm text-[11px]">High Bitrate</span>
+</div>
+<div class="flex items-center space-x-2">
+<button aria-label="Call back Priya V." class="h-8 px-3 rounded-lg bg-primary-container text-on-primary flex items-center space-x-1 font-label-sm text-label-sm shadow-sm hover:opacity-95 active:scale-95 transition-all" onclick="triggerQuickCall('video', 'Priya V.')" type="button">
+<span class="material-symbols-outlined text-[15px]">videocam</span>
+<span>Video Call</span>
+</button>
+<button aria-label="More actions for Priya V." class="w-8 h-8 rounded-lg bg-surface-container-highest text-on-surface flex items-center justify-center hover:bg-surface-variant transition-colors" onclick="toggleContextMenu('menu4')" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<div class="hidden absolute right-3 bottom-12 w-44 bg-surface-container-lowest rounded-xl shadow-xl p-1.5 z-20 space-y-1" id="menu4">
+<button class="w-full text-left px-2.5 py-1.5 text-on-surface hover:bg-surface-container-high rounded-lg font-label-sm text-label-sm flex items-center space-x-2" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">badge</span>
+<span>View Alias Card</span>
+</button>
+<button class="w-full text-left px-2.5 py-1.5 text-on-surface hover:bg-surface-container-high rounded-lg font-label-sm text-label-sm flex items-center space-x-2" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">flag</span>
+<span>Report Caller</span>
+</button>
+<button class="w-full text-left px-2.5 py-1.5 text-error hover:bg-error-container/30 rounded-lg font-label-sm text-label-sm flex items-center space-x-2" onclick="blockUserFromItem(this, 'Priya V.')" type="button">
+<span class="material-symbols-outlined text-[16px] text-error">block</span>
+<span>Block Contact</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Blocked Contacts Section (Hidden by Default, toggled via Tab) -->
+<div class="hidden px-margin-mobile py-1 space-y-3 flex-col" id="blockedCallsSection">
+<div class="bg-surface-container-low rounded-xl p-3 flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-error text-[20px]">shield_with_heart</span>
+<div>
+<h2 class="font-label-md text-label-md text-on-surface font-semibold">Protection Active</h2>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Blocked callers cannot ring or view your online presence.</p>
+</div>
+</div>
+</div>
+<!-- Blocked Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-3">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center text-outline flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">person_off</span>
+</div>
+<div>
+<div class="flex items-center space-x-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Vikram S.</span>
+<span class="font-label-sm text-label-sm text-outline">#USR-3104</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Blocked on 21 Oct, 2024</p>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest font-label-sm text-label-sm font-semibold transition-colors shadow-sm" onclick="unblockUser(this, 'Vikram S.')" type="button">
+          Unblock
+        </button>
+</div>
+<div class="flex items-center space-x-2">
+<span class="bg-error-container text-on-error-container px-2.5 py-0.5 rounded-full font-label-sm text-[11px] font-semibold flex items-center space-x-1">
+<span class="material-symbols-outlined text-[13px]">gavel</span>
+<span>Harassment / Inappropriate</span>
+</span>
+<span class="text-outline font-body-sm text-[11px]">P2P Token Revoked</span>
+</div>
+</div>
+<!-- Blocked Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-3">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center text-outline flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">no_accounts</span>
+</div>
+<div>
+<div class="flex items-center space-x-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Masked Host #409</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Blocked on 16 Oct, 2024</p>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest font-label-sm text-label-sm font-semibold transition-colors shadow-sm" onclick="unblockUser(this, 'Masked Host #409')" type="button">
+          Unblock
+        </button>
+</div>
+<div class="flex items-center space-x-2">
+<span class="bg-surface-container-highest text-on-surface-variant px-2.5 py-0.5 rounded-full font-label-sm text-[11px] font-semibold flex items-center space-x-1">
+<span class="material-symbols-outlined text-[13px]">credit_card_off</span>
+<span>Payment Dispute</span>
+</span>
+<span class="text-outline font-body-sm text-[11px]">Auto Filtered</span>
+</div>
+</div>
+</div>
+<!-- Reassurance & Security Guarantee Card Footer -->
+<div class="px-margin-mobile pt-5 pb-6">
+<div class="bg-surface-container-low rounded-2xl p-4 text-center shadow-sm space-y-2.5">
+<div class="w-10 h-10 mx-auto rounded-full bg-primary-container/15 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold">Antharangam Zero-Footprint Pledge</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs mx-auto">
+        Zero Audio/Video Recordings Kept • 100% End-to-End Encrypted Private Connections.
+      </p>
+<div class="pt-1 flex items-center justify-center space-x-2">
+<div class="flex items-center space-x-1 bg-surface-container-lowest px-2.5 py-1 rounded-full text-outline shadow-sm">
+<span class="material-symbols-outlined text-[14px] text-primary">lock</span>
+<span class="font-label-sm text-[10px] text-on-surface font-semibold uppercase tracking-wider">256-Bit SSL Secured</span>
+</div>
+<div class="flex items-center space-x-1 bg-surface-container-lowest px-2.5 py-1 rounded-full text-outline shadow-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">visibility_off</span>
+<span class="font-label-sm text-[10px] text-on-surface font-semibold uppercase tracking-wider">Anonymized Peers</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Dynamic Feedback Toast Overlay -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-4 py-2.5 rounded-full font-label-sm text-label-sm shadow-xl flex items-center space-x-2 opacity-0 pointer-events-none transition-all duration-300 z-50" id="actionToast">
+<span class="material-symbols-outlined text-primary-fixed-dim text-[18px]">check_circle</span>
+<span id="toastMessage">Action completed</span>
+</div>
+</div>
+<script>
+  function switchCallTab(tab) {
+    const recentSection = document.getElementById('recentCallsSection');
+    const blockedSection = document.getElementById('blockedCallsSection');
+    const tabRecent = document.getElementById('tabRecent');
+    const tabBlocked = document.getElementById('tabBlocked');
+
+    if (tab === 'recent') {
+      recentSection.classList.remove('hidden');
+      recentSection.classList.add('flex');
+      blockedSection.classList.add('hidden');
+      blockedSection.classList.remove('flex');
+
+      tabRecent.className = "flex-1 py-2 rounded-lg font-label-md text-label-md flex items-center justify-center space-x-1.5 transition-all bg-primary-container text-on-primary shadow-sm";
+      tabBlocked.className = "flex-1 py-2 rounded-lg font-label-md text-label-md flex items-center justify-center space-x-1.5 transition-all text-on-surface-variant hover:text-on-surface";
+    } else {
+      recentSection.classList.add('hidden');
+      recentSection.classList.remove('flex');
+      blockedSection.classList.remove('hidden');
+      blockedSection.classList.add('flex');
+
+      tabBlocked.className = "flex-1 py-2 rounded-lg font-label-md text-label-md flex items-center justify-center space-x-1.5 transition-all bg-primary-container text-on-primary shadow-sm";
+      tabRecent.className = "flex-1 py-2 rounded-lg font-label-md text-label-md flex items-center justify-center space-x-1.5 transition-all text-on-surface-variant hover:text-on-surface";
+    }
+  }
+
+  function toggleContextMenu(menuId) {
+    const targetMenu = document.getElementById(menuId);
+    if (!targetMenu) return;
+    const isHidden = targetMenu.classList.contains('hidden');
+    
+    // Close other open menus
+    ['menu1', 'menu2', 'menu3', 'menu4'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.add('hidden');
+    });
+
+    if (isHidden) {
+      targetMenu.classList.remove('hidden');
+    }
+  }
+
+  function showToast(msg) {
+    const toast = document.getElementById('actionToast');
+    const label = document.getElementById('toastMessage');
+    if (!toast || !label) return;
+    label.innerText = msg;
+    toast.classList.remove('opacity-0', 'pointer-events-none');
+    toast.classList.add('opacity-100');
+    setTimeout(() => {
+      toast.classList.add('opacity-0', 'pointer-events-none');
+      toast.classList.remove('opacity-100');
+    }, 2400);
+  }
+
+  function triggerQuickCall(type, name) {
+    showToast(`Connecting encrypted ${type} line to ${name}...`);
+  }
+
+  function unblockUser(button, name) {
+    button.innerText = 'Unblocked';
+    button.disabled = true;
+    button.classList.add('opacity-50');
+    showToast(`${name} unblocked successfully`);
+  }
+
+  function blockUserFromItem(element, name) {
+    const card = element.closest('.bg-surface-container-lowest');
+    if (card) {
+      card.style.opacity = '0.35';
+      card.style.pointerEvents = 'none';
+    }
+    showToast(`${name} has been added to Blocked List`);
+  }
+
+  // Close menus when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('button[onclick*="toggleContextMenu"]') && !e.target.closest('[id^="menu"]')) {
+      ['menu1', 'menu2', 'menu3', 'menu4'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add('hidden');
+      });
+    }
+  });
+
+  // Basic Filter by Caller Name or ID
+  const searchInput = document.getElementById('callerSearchInput');
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      const query = e.target.value.toLowerCase().trim();
+      const recentCards = document.querySelectorAll('#recentCallsSection > .bg-surface-container-lowest');
+      recentCards.forEach(card => {
+        const textContent = card.innerText.toLowerCase();
+        if (textContent.includes(query)) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  }
+</script></main></body></html>

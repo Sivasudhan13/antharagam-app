@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "bash ./.github/hooks/app-store-compliance-guard.sh",
+        "powershell": "$input | & bash './.github/hooks/app-store-compliance-guard.sh'; exit $LASTEXITCODE",
+        "timeoutSec": 300
+      }
+    ],
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "bash ./.github/hooks/app-store-compliance-guard.sh",
+        "timeout": 300
+      }
+    ]
+  }
+}

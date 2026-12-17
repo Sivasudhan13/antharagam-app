@@ -1,0 +1,332 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#fcf8ff;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "tertiary": "#4f4e56", "surface": "#fcf8ff", "surface-tint": "#732ee4", "primary-container": "#7c3aed", "tertiary-fixed-dim": "#c7c5cf", "on-primary-fixed": "#25005a", "on-background": "#181445", "on-surface": "#181445", "error-container": "#ffdad6", "on-primary-container": "#ede0ff", "inverse-on-surface": "#f3eeff", "on-primary-fixed-variant": "#5a00c6", "surface-container": "#efebff", "on-error": "#ffffff", "on-tertiary-fixed": "#1b1b22", "secondary-container": "#ab8ffe", "background": "#fcf8ff", "on-tertiary": "#ffffff", "on-tertiary-fixed-variant": "#46464e", "on-secondary": "#ffffff", "inverse-surface": "#2d2a5b", "secondary-fixed": "#e8ddff", "secondary-fixed-dim": "#cebdff", "on-secondary-container": "#3f1e8c", "on-surface-variant": "#4a4455", "on-tertiary-container": "#e8e5ef", "primary-fixed": "#eaddff", "on-secondary-fixed": "#21005e", "outline": "#7b7487", "outline-variant": "#ccc3d8", "surface-container-lowest": "#ffffff", "surface-container-high": "#e9e5ff", "error": "#ba1a1a", "on-primary": "#ffffff", "surface-dim": "#dad6ff", "surface-container-highest": "#e3dfff", "on-secondary-fixed-variant": "#4f319c", "tertiary-fixed": "#e4e1eb", "surface-variant": "#e3dfff", "surface-bright": "#fcf8ff", "on-error-container": "#93000a", "surface-container-low": "#f6f2ff", "primary-fixed-dim": "#d2bbff", "tertiary-container": "#67666e", "primary": "#630ed4", "secondary": "#674bb5", "inverse-primary": "#d2bbff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-sm": "0.5rem", "gutter": "1.5rem", "space-md": "1rem", "space-xl": "2.5rem", "gutter-mobile": "1rem", "margin-mobile": "1.25rem", "space-xs": "0.25rem", "margin": "3rem", "space-lg": "1.5rem" }, fontFamily: { "headline-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "display": ["Plus Jakarta Sans"], "display-mobile": ["Plus Jakarta Sans"] }, fontSize: { "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.015em", fontWeight: "600" }], "body-md": ["15px", { lineHeight: "24px", fontWeight: "400" }], "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }], "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }], "label-md": ["13px", { lineHeight: "18px", fontWeight: "500" }], "label-sm": ["11px", { lineHeight: "16px", letterSpacing: "0.03em", fontWeight: "600" }], "headline-lg-mobile": ["26px", { lineHeight: "34px", letterSpacing: "-0.015em", fontWeight: "600" }], "label-lg": ["15px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-md": ["22px", { lineHeight: "30px", letterSpacing: "-0.01em", fontWeight: "600" }], "display": ["44px", { lineHeight: "52px", letterSpacing: "-0.02em", fontWeight: "700" }], "display-mobile": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen"><main class="flex-1 flex flex-col relative w-full px-gutter-mobile pb-24 bg-surface pt-safe"><div class="flex flex-col w-full">
+<!-- Brand Header / Status Panel -->
+<div class="flex items-center justify-between py-space-sm mb-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-md text-headline-md tracking-tight text-primary font-bold">ANTHARANGAM</span>
+<span class="inline-flex relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-tertiary">அந்தரங்கம்</span>
+<span class="text-outline-variant font-label-sm">•</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Encrypted Safe Mesh</span>
+</div>
+</div>
+<!-- Wallet Coin Pill -->
+<button aria-label="Wallet balance and recharge" class="flex items-center gap-1.5 bg-surface-container-high px-space-sm py-1.5 rounded-full shadow-sm active:scale-95 transition-transform">
+<span class="text-base select-none">🪙</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold tracking-tight">2,450</span>
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-1.5 py-0.5 rounded-full font-bold flex items-center gap-0.5 ml-0.5">
+<span class="material-symbols-outlined text-[12px] leading-none">add</span>
+        Add
+      </span>
+</button>
+</div>
+<!-- Safety & Anonymity Horizon Ticker -->
+<div class="mb-space-md -mx-gutter-mobile px-gutter-mobile overflow-x-auto flex gap-space-sm pb-1 select-none">
+<div class="flex-shrink-0 flex items-center gap-2 bg-surface-container-low px-space-sm py-2 rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">100% Anonymous Tunnel</span>
+<span class="font-label-sm text-[10px] text-tertiary">Zero real identity or voice footprint</span>
+</div>
+</div>
+<div class="flex-shrink-0 flex items-center gap-2 bg-surface-container-low px-space-sm py-2 rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">lock</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Zero-Knowledge Mesh</span>
+<span class="font-label-sm text-[10px] text-tertiary">E2E ephemeral key generation</span>
+</div>
+</div>
+<div class="flex-shrink-0 flex items-center gap-2 bg-surface-container-low px-space-sm py-2 rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px]">masks</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Active AI Cloaking</span>
+<span class="font-label-sm text-[10px] text-tertiary">Synthetic voice modulator enabled</span>
+</div>
+</div>
+<div class="flex-shrink-0 flex items-center gap-2 bg-surface-container-low px-space-sm py-2 rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-secondary-container text-[18px]">token</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Per-Minute Escrow</span>
+<span class="font-label-sm text-[10px] text-tertiary">Pay only for active connected seconds</span>
+</div>
+</div>
+</div>
+<!-- Filter Pills Bar -->
+<div class="flex items-center gap-1.5 overflow-x-auto pb-space-sm mb-space-sm -mx-gutter-mobile px-gutter-mobile"><button class="filter-pill flex-shrink-0 px-3 py-1.5 rounded-full font-label-md text-label-md bg-primary text-on-primary font-semibold flex items-center gap-1 transition-colors" data-category="popular"><span class="material-symbols-outlined text-[16px]">trending_up</span>Most Popular</button><button class="filter-pill flex-shrink-0 px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant font-medium flex items-center gap-1 hover:text-primary transition-colors" data-category="new"><span class="material-symbols-outlined text-[16px]">spark</span>New</button></div>
+<!-- Creator Grid Section Title -->
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Available Creators</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.2 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold">14 Active</span>
+</div>
+<div class="flex items-center gap-1 text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span class="font-label-sm text-label-sm font-semibold">Filter</span>
+</div>
+</div>
+<!-- 2-Column Grid of Female Content Creator Cards -->
+<div class="grid grid-cols-2 gap-space-sm w-full">
+<!-- Card 1: Aura Valkyrie -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="relative w-full aspect-square overflow-hidden bg-surface-container">
+<img alt="Aura Valkyrie cybernetic masked persona" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrAq84z17JpzWf2Yb-Bq0t54f4bKLcEMHQYLi0dp2zeRDmaOejTiLtFGF7bQXpqEifQtinnVf411aOuuYa7C6yWGdsRyJznnD0izfWuEfBWuASjGNdBTqiGkGSPtV1_4XLmgBqTLa6nOXWltC5nXoBO-_6voH1Sbgb3KFc0yoZ7I1kAIkeM4jhl6MjIIEG8JuH0kTTR9DvkSd1p3YD3jYRrBAayp2Ed1P7JZsmwb2llJ">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-black/20"></div>
+<!-- Status Badges Floating -->
+<div class="absolute top-2 left-2 flex items-center gap-1 bg-surface/90 backdrop-blur-md px-2 py-0.5 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+<span class="font-label-sm text-[10px] text-on-surface font-bold uppercase tracking-wider">Live</span>
+</div>
+<div class="absolute top-2 right-2 bg-on-surface/60 backdrop-blur-md text-surface px-1.5 py-0.5 rounded-full flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px] text-amber-300" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-[10px] font-semibold">4.9</span>
+</div>
+<div class="absolute bottom-2 left-2 right-2 flex items-center justify-between text-surface">
+<span class="font-label-sm text-label-sm font-semibold truncate drop-shadow">Aura Valkyrie</span>
+<span class="font-label-sm text-[10px] bg-primary/80 backdrop-blur-sm text-on-primary px-1.5 py-0.5 rounded font-medium">35🪙/m</span>
+</div>
+</div>
+<div class="p-2 flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-tertiary">
+<span class="font-label-sm text-[10px] truncate">Tamil, English</span>
+<span class="font-label-sm text-[10px] text-secondary font-medium">1.2k calls</span>
+</div>
+<!-- Action Call Buttons -->
+<div class="grid grid-cols-2 gap-1.5 mt-0.5">
+<button aria-label="Audio call Aura Valkyrie" class="call-btn flex items-center justify-center gap-1 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-variant transition-colors active:scale-95" data-creator="Aura Valkyrie" data-type="audio">
+<span class="material-symbols-outlined text-[15px]">call</span>
+<span class="font-label-sm text-[11px] font-semibold">Audio</span>
+</button>
+<button aria-label="Masked video call Aura Valkyrie" class="call-btn flex items-center justify-center gap-1 py-1.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-colors active:scale-95 shadow-sm" data-creator="Aura Valkyrie" data-type="video">
+<span class="material-symbols-outlined text-[15px]">videocam</span>
+<span class="font-label-sm text-[11px] font-semibold">Video</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2: Celestial Vesper -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="relative w-full aspect-square overflow-hidden bg-surface-container">
+<img alt="Celestial Vesper masked celestial mystic persona" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBtGP3k5vA91zTyquKmX3xE982uMn11JYyDqgA34XNM2yQHcQ9F6I2TWnZmy3iRBFnZhkZb11BL9PpQzxmWuv5_wwHLAhtLVGWSMsvug7isyjiy9DtCwrXozBrmA-Y7_QeGohd5VAV6ReovA4wrsRUxiIgaT_EMOT6CGoXoOUtiFkurBy27nhHoeHGMW86IauufM4wJIIBLpNN1RTucV9QVf9-1hiR4n8hXjhQ_7a48">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-black/20"></div>
+<div class="absolute top-2 left-2 flex items-center gap-1 bg-surface/90 backdrop-blur-md px-2 py-0.5 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+<span class="font-label-sm text-[10px] text-on-surface font-bold uppercase tracking-wider">Live</span>
+</div>
+<div class="absolute top-2 right-2 bg-on-surface/60 backdrop-blur-md text-surface px-1.5 py-0.5 rounded-full flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px] text-amber-300" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-[10px] font-semibold">5.0</span>
+</div>
+<div class="absolute bottom-2 left-2 right-2 flex items-center justify-between text-surface">
+<span class="font-label-sm text-label-sm font-semibold truncate drop-shadow">Celestial Vesper</span>
+<span class="font-label-sm text-[10px] bg-primary/80 backdrop-blur-sm text-on-primary px-1.5 py-0.5 rounded font-medium">40🪙/m</span>
+</div>
+</div>
+<div class="p-2 flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-tertiary">
+<span class="font-label-sm text-[10px] truncate">Tamil, Hindi</span>
+<span class="font-label-sm text-[10px] text-secondary font-medium">2.4k calls</span>
+</div>
+<div class="grid grid-cols-2 gap-1.5 mt-0.5">
+<button aria-label="Audio call Celestial Vesper" class="call-btn flex items-center justify-center gap-1 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-variant transition-colors active:scale-95" data-creator="Celestial Vesper" data-type="audio">
+<span class="material-symbols-outlined text-[15px]">call</span>
+<span class="font-label-sm text-[11px] font-semibold">Audio</span>
+</button>
+<button aria-label="Masked video call Celestial Vesper" class="call-btn flex items-center justify-center gap-1 py-1.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-colors active:scale-95 shadow-sm" data-creator="Celestial Vesper" data-type="video">
+<span class="material-symbols-outlined text-[15px]">videocam</span>
+<span class="font-label-sm text-[11px] font-semibold">Video</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3: Porcelain Siren -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="relative w-full aspect-square overflow-hidden bg-surface-container">
+<img alt="Porcelain Siren futuristic sculpted android aesthetic" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrAQsoYJluWz-w--kTIlKAvEbvvFmVKpYTWRm71Fc7MUWtOMFnSOlyLGJxpBipFId1dWdZfg1LWf_xEnxHfHci87pEn8cGMjmph586yoK-WrsYsfnrJw4pB3lZoOxgYV_AwXukIVqWhwjur41aV5i8uCNkbpeq602o21GT1UZaAg08ECEj7V0QC72hr_VxlZ3m5lPcl-foeTOZLEq6O4Mx7wOz3YcQvgCa5XFQeZwR47">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-black/20"></div>
+<div class="absolute top-2 left-2 flex items-center gap-1 bg-surface/90 backdrop-blur-md px-2 py-0.5 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+<span class="font-label-sm text-[10px] text-on-surface font-bold uppercase tracking-wider">Live</span>
+</div>
+<div class="absolute top-2 right-2 bg-on-surface/60 backdrop-blur-md text-surface px-1.5 py-0.5 rounded-full flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px] text-amber-300" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-[10px] font-semibold">4.8</span>
+</div>
+<div class="absolute bottom-2 left-2 right-2 flex items-center justify-between text-surface">
+<span class="font-label-sm text-label-sm font-semibold truncate drop-shadow">Porcelain Siren</span>
+<span class="font-label-sm text-[10px] bg-primary/80 backdrop-blur-sm text-on-primary px-1.5 py-0.5 rounded font-medium">30🪙/m</span>
+</div>
+</div>
+<div class="p-2 flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-tertiary">
+<span class="font-label-sm text-[10px] truncate">Tamil, Telugu</span>
+<span class="font-label-sm text-[10px] text-secondary font-medium">890 calls</span>
+</div>
+<div class="grid grid-cols-2 gap-1.5 mt-0.5">
+<button aria-label="Audio call Porcelain Siren" class="call-btn flex items-center justify-center gap-1 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-variant transition-colors active:scale-95" data-creator="Porcelain Siren" data-type="audio">
+<span class="material-symbols-outlined text-[15px]">call</span>
+<span class="font-label-sm text-[11px] font-semibold">Audio</span>
+</button>
+<button aria-label="Masked video call Porcelain Siren" class="call-btn flex items-center justify-center gap-1 py-1.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-colors active:scale-95 shadow-sm" data-creator="Porcelain Siren" data-type="video">
+<span class="material-symbols-outlined text-[15px]">videocam</span>
+<span class="font-label-sm text-[11px] font-semibold">Video</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 4: Cyber Bastet -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="relative w-full aspect-square overflow-hidden bg-surface-container">
+<img alt="Cyber Bastet metallic geometric feline helm persona" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrApHat1VghpXAWzlyzjon-2YsM-rLcU6UkS-lcHfPt28-eE_SUWWPFb1zRYzDH-x0gObILYp8dfxko4WXNdOKNyZR31iMILwHFVrxKGEdCNFaGIVK4-5U3Tz2BN0yx5L1vPqorRYZKYQMobVH7y0S5biZiqZTp6BJg0yvi0RknQipd2IE1Sn1WkMb4_eBQ5nejzdlWCMaTzvH_XFTi2FkM-BZTBLOQDFBhYA0ASMLl6">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-black/20"></div>
+<div class="absolute top-2 left-2 flex items-center gap-1 bg-surface/90 backdrop-blur-md px-2 py-0.5 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+<span class="font-label-sm text-[10px] text-on-surface font-bold uppercase tracking-wider">In Call</span>
+</div>
+<div class="absolute top-2 right-2 bg-on-surface/60 backdrop-blur-md text-surface px-1.5 py-0.5 rounded-full flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px] text-amber-300" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-[10px] font-semibold">4.9</span>
+</div>
+<div class="absolute bottom-2 left-2 right-2 flex items-center justify-between text-surface">
+<span class="font-label-sm text-label-sm font-semibold truncate drop-shadow">Cyber Bastet</span>
+<span class="font-label-sm text-[10px] bg-primary/80 backdrop-blur-sm text-on-primary px-1.5 py-0.5 rounded font-medium">35🪙/m</span>
+</div>
+</div>
+<div class="p-2 flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-tertiary">
+<span class="font-label-sm text-[10px] truncate">Tamil, Malayalam</span>
+<span class="font-label-sm text-[10px] text-secondary font-medium">1.7k calls</span>
+</div>
+<div class="grid grid-cols-2 gap-1.5 mt-0.5">
+<button aria-label="Audio call Cyber Bastet" class="call-btn flex items-center justify-center gap-1 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-variant transition-colors active:scale-95" data-creator="Cyber Bastet" data-type="audio">
+<span class="material-symbols-outlined text-[15px]">call</span>
+<span class="font-label-sm text-[11px] font-semibold">Audio</span>
+</button>
+<button aria-label="Masked video call Cyber Bastet" class="call-btn flex items-center justify-center gap-1 py-1.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-colors active:scale-95 shadow-sm" data-creator="Cyber Bastet" data-type="video">
+<span class="material-symbols-outlined text-[15px]">videocam</span>
+<span class="font-label-sm text-[11px] font-semibold">Video</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Rapid Match Lounge Prompt -->
+<div class="mt-space-md bg-gradient-to-r from-primary to-primary-container p-space-md rounded-2xl text-on-primary shadow-md flex items-center justify-between">
+<div class="flex flex-col pr-2">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+<span class="font-label-lg text-label-lg font-bold">Instant Anonymous Match</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-primary-container">Connect directly to an available verified host within 5 seconds.</p>
+</div>
+<button class="flex-shrink-0 bg-surface-container-lowest text-primary font-label-md text-label-md font-bold px-3 py-2 rounded-xl shadow active:scale-95 transition-transform flex items-center gap-1" id="quickMatchBtn">
+<span>Connect</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+<!-- Ephemeral Call Initiation Sheet (Hidden State) -->
+<div class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-end justify-center" id="callOverlay">
+<div class="w-full max-w-md bg-surface rounded-t-2xl p-space-md flex flex-col gap-space-md animate-in slide-in-from-bottom duration-300">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]" id="modalIcon">call</span>
+</div>
+<div>
+<h3 class="font-headline-md text-[18px] text-on-surface font-bold" id="modalTitle">Connecting Secure Tunnel</h3>
+<p class="font-body-sm text-body-sm text-tertiary" id="modalSubtitle">Cloaking voice &amp; routing through TOR mesh</p>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary" id="closeCallModal">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-xl flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">encrypted</span>
+<span class="text-on-surface font-medium">Session Rate</span>
+</div>
+<span class="font-bold text-primary font-headline-md text-[16px]">30 Coins / min</span>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 py-3 rounded-xl bg-surface-container-high text-on-surface-variant font-label-lg font-semibold active:scale-95 transition-transform" id="cancelCallBtn">
+          Cancel
+        </button>
+<button class="flex-1 py-3 rounded-xl bg-primary text-on-primary font-label-lg font-bold shadow-md active:scale-95 transition-transform flex items-center justify-center gap-1" id="confirmCallBtn">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+          Start Anonymous Call
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Filter switching
+  const filterPills = document.querySelectorAll('.filter-pill');
+  filterPills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      filterPills.forEach(p => {
+        p.classList.remove('bg-primary', 'text-on-primary', 'font-semibold');
+        p.classList.add('bg-surface-container-high', 'text-on-surface-variant', 'font-medium');
+      });
+      pill.classList.remove('bg-surface-container-high', 'text-on-surface-variant', 'font-medium');
+      pill.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+    });
+  });
+
+  // Call Initiation Modal Triggers
+  const callOverlay = document.getElementById('callOverlay');
+  const closeCallModal = document.getElementById('closeCallModal');
+  const cancelCallBtn = document.getElementById('cancelCallBtn');
+  const confirmCallBtn = document.getElementById('confirmCallBtn');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalSubtitle = document.getElementById('modalSubtitle');
+  const modalIcon = document.getElementById('modalIcon');
+
+  function openModal(creator, type) {
+    modalTitle.textContent = `${type === 'video' ? 'Masked Video' : 'Audio Lounge'} with ${creator}`;
+    modalSubtitle.textContent = type === 'video' 
+      ? '3D Avatar filter dynamic active. Identity cloaked.'
+      : 'End-to-end encrypted real-time anonymous audio tunnel.';
+    modalIcon.textContent = type === 'video' ? 'videocam' : 'call';
+    callOverlay.classList.remove('hidden');
+  }
+
+  function closeModal() {
+    callOverlay.classList.add('hidden');
+  }
+
+  document.querySelectorAll('.call-btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const creator = btn.getAttribute('data-creator');
+      const type = btn.getAttribute('data-type');
+      openModal(creator, type);
+    });
+  });
+
+  document.getElementById('quickMatchBtn')?.addEventListener('click', () => {
+    openModal('Rapid Match Lounge', 'audio');
+  });
+
+  closeCallModal?.addEventListener('click', closeModal);
+  cancelCallBtn?.addEventListener('click', closeModal);
+
+  confirmCallBtn?.addEventListener('click', () => {
+    confirmCallBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span> Dialing Mesh...';
+    setTimeout(() => {
+      confirmCallBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">check_circle</span> Connected!';
+      setTimeout(() => {
+        closeModal();
+        confirmCallBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">lock</span> Start Anonymous Call';
+      }, 1000);
+    }, 1200);
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-4px_20px_rgba(124,58,237,0.06)]" data-active-classes="text-primary-container font-semibold bg-surface-container-high/80"><div class="flex justify-around items-center h-16 px-gutter-mobile"><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 px-space-sm rounded-xl transition-colors text-primary-container font-semibold bg-surface-container-high/80" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm tracking-wide">Home</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 px-space-sm rounded-xl text-on-surface-variant transition-colors" data-path="calls" href="#"><span class="material-symbols-outlined text-[24px]">call</span><span class="font-label-sm text-label-sm tracking-wide">Calls</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 px-space-sm rounded-xl text-on-surface-variant transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">account_circle</span><span class="font-label-sm text-label-sm tracking-wide">Profile</span></a></div></nav>
+
+</body></html>

@@ -1,0 +1,10 @@
+cd backend
+
+# 1. Start MongoDB (must be running locally)
+# 2. Seed sample data
+npm run seed
+
+# 3. Start dev server
+npm run dev
+
+Keep the existing Agora integration unchanged. Try implementing WebRTC separately for voice and video calling. Test WebRTC with React Native CLI and compare its call quality, connectivity, and performance with Agora. Do not remove or modify the working Agora implementation until WebRTC is fully tested.

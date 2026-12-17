@@ -1,0 +1,65 @@
+--->cli Project set up 
+
+npx @react-native-community/cli@latest init ProjectName
+
+
+--->package install 
+
+npm install
+
+--->run the code 
+
+npm start
+
+----> for android run cmd
+
+npm run android
+
+
+
+---->For Wireless Debugging : 
+
+adb pair 192.168.1.14:24586
+paring code : 367489
+
+adb connect 192.168.1.14:98375
+
+
+--------->what error you need find use this cmd 
+
+npx react-native doctor
+
+react native vertor icon
+
+makeapp icon -->websie for  logo
+
+svg ---> react native svg npm package
+
+react native svg transformer npmpacksge
+
+reactive native iframe npm package
+
+react native paper ---> coponents
+
+
+-------------------
+# 1. Start backend
+cd e:/invoices/draft/a-mobile/backend && npm run dev
+
+# 2. Start tunnel (get new URL from output)
+e:/invoices/draft/a-mobile/cloudflared.exe tunnel --url http://localhost:5000
+
+# 3. Copy the https://xxxx.trycloudflare.com URL
+# 4. Update TUNNEL_URL in src/api/client.ts
+# 5. Rebuild APK: cd android && ./gradlew assembleRelease
+
+
+# 1. Start backend
+cd e:/invoices/draft/a-mobile/backend && npm run dev
+
+# 2. Start tunnel (get new URL from output)
+e:/invoices/draft/a-mobile/cloudflared.exe tunnel --url http://localhost:5000
+
+# 3. Copy the https://xxxx.trycloudflare.com URL
+# 4. Update TUNNEL_URL in src/api/client.ts
+# 5. Rebuild APK: cd android && ./gradlew assembleRelease
